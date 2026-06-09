@@ -389,23 +389,28 @@ app.get('/api/live-sse', async (req, res) => {
    req.on('close', () => clearInterval(interval));
 });
 
-app.listen(PORT, async () => {
-  // Initialize vector store and load temple knowledge for semantic search
-  try {
-    await vectorStore.init();
-    const knowledgePath = path.join(__dirname, 'data', 'templeKnowledge.json');
-    const raw = fs.readFileSync(knowledgePath, 'utf8');
-    const parsed = JSON.parse(raw);
-    const docs = (parsed.templeKnowledge || []).map(t => ({
-      id: t.id,
-      text: `${t.name}. ${t.history}. ${t.darshan_details ? t.darshan_details.timings : ''}`,
-      metadata: t
-    }));
-    await vectorStore.addDocuments(docs);
-    console.log('[VECTOR STORE] Loaded', docs.length, 'documents');
-  } catch (e) {
-    console.error('[VECTOR STORE] Failed to load knowledge:', e);
-  }
+let runtimeInitialized = false;
+let livePollerStarted = false;
+
+async function initializeRuntime() {
+   if (runtimeInitialized) return;
+
+   // Initialize vector store and load temple knowledge for semantic search
+   try {
+      await vectorStore.init();
+      const knowledgePath = path.join(__dirname, 'data', 'templeKnowledge.json');
+      const raw = fs.readFileSync(knowledgePath, 'utf8');
+      const parsed = JSON.parse(raw);
+      const docs = (parsed.templeKnowledge || []).map(t => ({
+         id: t.id,
+         text: `${t.name}. ${t.history}. ${t.darshan_details ? t.darshan_details.timings : ''}`,
+         metadata: t
+      }));
+      await vectorStore.addDocuments(docs);
+      console.log('[VECTOR STORE] Loaded', docs.length, 'documents');
+   } catch (e) {
+      console.error('[VECTOR STORE] Failed to load knowledge:', e);
+   }
 
    // Ensure query cache table exists for injected/cached query responses
    try {
@@ -420,21 +425,40 @@ app.listen(PORT, async () => {
          last_hit TIMESTAMP DEFAULT CURRENT_TIMESTAMP
       );`);
       console.log('[DB] query_cache table ensured');
-   } catch (e) { console.error('[DB] Failed to ensure query_cache table', e.message); }
+   } catch (e) {
+      console.error('[DB] Failed to ensure query_cache table', e.message);
+   }
 
-  console.log(`🚀 Mission Control Scraper Backend running on http://localhost:${PORT}`);
-  console.log(`🏰 PostgreSQL Sacred Link Active: ${process.env.DB_NAME}`);
-   // Background poller: keep live data cache warm by fetching all sectors periodically
-   // Also run immediately on boot so the cache is warm before the first browser request
-   try {
-      const runPoller = () => {
-         fetchAllSectorsData(true).catch((e) => console.warn('[LIVE POLLER] fetchAllSectorsData failed', e && e.message));
-      };
-      runPoller(); // warm cache immediately at startup
-      setInterval(runPoller, LIVE_POLL_INTERVAL_MS);
-      console.log(`[LIVE POLLER] started (${Math.round(LIVE_POLL_INTERVAL_MS / 60000)} minute interval, forced refresh + immediate boot warm)`);
-   } catch (e) { console.warn('[LIVE POLLER] failed to start', e && e.message); }
-});
+   runtimeInitialized = true;
+
+   // Keep local long-running node server warm with periodic refreshes.
+   if (!livePollerStarted && !process.env.VERCEL) {
+      try {
+         const runPoller = () => {
+            fetchAllSectorsData(true).catch((e) => console.warn('[LIVE POLLER] fetchAllSectorsData failed', e && e.message));
+         };
+         runPoller();
+         setInterval(runPoller, LIVE_POLL_INTERVAL_MS);
+         livePollerStarted = true;
+         console.log(`[LIVE POLLER] started (${Math.round(LIVE_POLL_INTERVAL_MS / 60000)} minute interval, forced refresh + immediate boot warm)`);
+      } catch (e) {
+         console.warn('[LIVE POLLER] failed to start', e && e.message);
+      }
+   }
+}
+
+if (require.main === module) {
+   app.listen(PORT, async () => {
+      await initializeRuntime();
+      console.log(`🚀 Mission Control Scraper Backend running on http://localhost:${PORT}`);
+      console.log(`🏰 PostgreSQL Sacred Link Active: ${process.env.DB_NAME}`);
+   });
+} else {
+   // Serverless runtimes import the app; initialize shared resources once per warm instance.
+   initializeRuntime().catch((e) => {
+      console.warn('[INIT] runtime init failed in serverless import', e && e.message);
+   });
+}
 
 app.get('/__ping', (req, res) => {
    res.json({ ok: true, timestamp: new Date().toISOString() });

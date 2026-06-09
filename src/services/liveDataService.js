@@ -1232,9 +1232,13 @@ export const submitIncident = async (sector, type, locationStr, coords) => {
  */
 export const subscribeToLiveTelemetry = (onData, onError) => {
    const baseUrl = import.meta.env.VITE_API_URL ? String(import.meta.env.VITE_API_URL).replace(/\/$/, '') : '';
+   const disableSseViaEnv = String(import.meta.env.VITE_DISABLE_SSE || '').toLowerCase() === 'true';
+   const looksLikeVercelHost = typeof window !== 'undefined' && /\.vercel\.app$/i.test(window.location.hostname || '');
+   const shouldUsePollingOnly = disableSseViaEnv || looksLikeVercelHost;
    let stopped = false;
    let eventSource = null;
    let reconnectTimer = null;
+   let pollingTimer = null;
 
    const clearReconnectTimer = () => {
       if (reconnectTimer) {
@@ -1242,6 +1246,39 @@ export const subscribeToLiveTelemetry = (onData, onError) => {
          reconnectTimer = null;
       }
    };
+
+   const clearPollingTimer = () => {
+      if (pollingTimer) {
+         clearInterval(pollingTimer);
+         pollingTimer = null;
+      }
+   };
+
+   const startPolling = () => {
+      clearPollingTimer();
+
+      const pollOnce = async () => {
+         if (stopped) return;
+         try {
+            const payload = await fetchAllSectorsData(true);
+            onData({ ...payload, type: 'GLOBAL_PULSE' });
+         } catch (err) {
+            if (onError) onError(err);
+         }
+      };
+
+      pollOnce();
+      pollingTimer = setInterval(pollOnce, 60000);
+   };
+
+   if (shouldUsePollingOnly || typeof EventSource === 'undefined') {
+      startPolling();
+      return () => {
+         stopped = true;
+         clearReconnectTimer();
+         clearPollingTimer();
+      };
+   }
 
    const connect = () => {
       if (stopped) return;
@@ -1281,6 +1318,7 @@ export const subscribeToLiveTelemetry = (onData, onError) => {
    return () => {
       stopped = true;
       clearReconnectTimer();
+      clearPollingTimer();
       if (eventSource) {
          eventSource.close();
          eventSource = null;
