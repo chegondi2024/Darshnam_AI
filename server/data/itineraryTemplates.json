@@ -1,0 +1,29 @@
+{
+  "tirupati": {
+    "default": [
+      { "id": "trek", "title": "Alipiri Footpath Trek", "type": "travel", "base_hours": 4.0, "cost": 0, "desc": "Ideal for physically fit pilgrims. Total distance 9km.", "condition": "pace == 'Fast' || pace == 'Moderate'", "weather_alert": "Avoid if heavy rain is predicted." },
+      { "id": "bus", "title": "Ghat Road Transit", "type": "travel", "base_hours": 1.0, "cost": 90, "desc": "Direct transit via APSRTC Saptagiri shuttles.", "condition": "pace == 'Relaxed' || seniors > 0", "weather_alert": "Recommended during rain/storm." },
+      { "id": "darshan_special", "title": "Special Entry reporting", "type": "darshan", "base_hours": 1.5, "cost": 300, "desc": "Report to ATC Car Parking area for Special Entry.", "condition": "seniors > 0 || kids > 0" },
+      { "id": "darshan_general", "title": "Sarva Darshnam", "type": "darshan", "base_hours": 6.0, "cost": 0, "desc": "Join the general queue at VQC complexes.", "condition": "seniors == 0 && kids == 0" },
+      { "id": "prasadam", "title": "Ladoo Counter", "type": "ritual", "base_hours": 0.5, "cost": 50, "desc": "Collect your prasadam from the main complex.", "condition": "true" }
+    ],
+    "constraints": {
+      "senior_safety": "Avoid hill treks. Use bus transit and report to Supadham entry for priority darshan.",
+      "kid_friendly": "Prioritize PAC stays and use baby feeding rooms near VQC 2."
+    }
+  },
+  "varanasi_kashi": {
+    "default": [
+      { "id": "ganga_dip", "title": "Ganga Snaan", "type": "ritual", "base_hours": 1.0, "cost": 0, "desc": "Holy dip at Dashashwamedh Ghat.", "condition": "true" },
+      { "id": "darshan", "title": "Kashi Vishwanath Darshan", "type": "darshan", "base_hours": 2.0, "cost": 0, "desc": "Experience the divine in the new Kashi Corridor.", "condition": "true" },
+      { "id": "annapurna", "title": "Annapurna Temple", "type": "ritual", "base_hours": 1.5, "cost": 0, "desc": "Visit the Mother of Food for Mahaprasadam.", "condition": "true" }
+    ]
+  },
+  "kedarnath": {
+    "default": [
+      { "id": "heli", "title": "Helicopter Transit", "type": "travel", "base_hours": 0.5, "cost": 2500, "desc": "Fastest route to the shrine. Requires prior booking.", "condition": "seniors > 0" },
+      { "id": "trek", "title": "Gaurikund Trek", "type": "travel", "base_hours": 7.0, "cost": 0, "desc": "A 16km spiritual journey through the mountains.", "condition": "seniors == 0" },
+      { "id": "darshan", "title": "Evening Aarti", "type": "darshan", "base_hours": 1.0, "cost": 0, "desc": "Experience the powerful evening rituals.", "condition": "true" }
+    ]
+  }
+}

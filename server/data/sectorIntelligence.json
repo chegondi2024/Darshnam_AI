@@ -1,0 +1,14 @@
+{
+  "tirupati": { "mantra": "Om Namo Venkatesaya", "name": "Tirupati", "code": "01", "coords": [13.6833, 79.3474], "aura": "gold" },
+  "vijayawada": { "mantra": "Om Namo Durgayai", "name": "Vijayawada", "code": "02", "coords": [16.5193, 80.6080], "aura": "emerald" },
+  "srisailam": { "mantra": "Om Namah Shivaya", "name": "Srisailam", "code": "03", "coords": [16.0733, 78.8683], "aura": "sapphire" },
+  "simhachalam": { "mantra": "Om Namo Narasimhaya", "name": "Simhachalam", "code": "04", "coords": [17.7664, 83.2505], "aura": "gold" },
+  "annavaram": { "mantra": "Om Namo Satyanarayanaya", "name": "Annavaram", "code": "05", "coords": [17.2797, 82.4042], "aura": "gold" },
+  "sabarimala": { "mantra": "Swamiye Saranam Ayyappa", "name": "Sabarimala", "code": "06", "coords": [9.4326, 77.0910], "aura": "sapphire" },
+  "madurai_meenakshi": { "mantra": "Om Shakti", "name": "Madurai", "code": "07", "coords": [9.9195, 78.1193], "aura": "emerald" },
+  "varanasi_kashi": { "mantra": "Har Har Mahadev", "name": "Varanasi", "code": "08", "coords": [25.3109, 83.0107], "aura": "sapphire" },
+  "puri_jagannath": { "mantra": "Jai Jagannath", "name": "Puri", "code": "09", "coords": [19.8049, 85.8179], "aura": "gold" },
+  "kedarnath": { "mantra": "Om Namah Shivaya", "name": "Kedarnath", "code": "10", "coords": [30.7352, 79.0669], "aura": "sapphire" },
+  "badrinath": { "mantra": "Om Namo Narayanaya", "name": "Badrinath", "code": "11", "coords": [30.7433, 79.4938], "aura": "gold" },
+  "somnath": { "mantra": "Jai Somnath", "name": "Somnath", "code": "12", "coords": [20.8880, 70.4010], "aura": "sapphire" }
+}

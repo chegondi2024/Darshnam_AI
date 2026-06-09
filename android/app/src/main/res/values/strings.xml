@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Darshanam AI</string>
+    <string name="title_activity_main">Darshanam AI</string>
+    <string name="package_name">com.chegondi.tirupatiai</string>
+    <string name="custom_url_scheme">com.chegondi.tirupatiai</string>
+</resources>

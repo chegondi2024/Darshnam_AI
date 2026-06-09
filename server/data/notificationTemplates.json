@@ -1,0 +1,15 @@
+{
+  "weather_priority": {
+    "RAIN": "Expected rain at {target_time}, moving {activity} to {optimized_time} for a peaceful experience.",
+    "STORM": "Tactical Storm Warning at {target_time}. AI suggests completing {activity} by {optimized_time}.",
+    "HEAT": "Extreme temperature alert at {target_time}. Moving {activity} to early morning window."
+  },
+  "crowd_openings": {
+    "DROP": "Massive Opening: {label} wait time has dropped to {new_time} hours in {sector}! Tactical window is OPEN.",
+    "SURGE": "AI Prediction: Upcoming surge at {target_time}. Arrive before {optimized_time} to maintain schedule integrity."
+  },
+  "emergency": {
+    "CRITICAL": "Sentinel Alert: {type} detected at {location}. Redirecting flow to secondary corridors.",
+    "ADVISORY": "Grid Advisory: {type} reported. Exercise caution in {location}."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "commands": {
+    "switch_sector": ["switch to", "go to", "change to", "initialize", "deploy", "open"],
+    "query_ai": ["ask", "tell me", "find", "locate", "explain", "where is", "how to"],
+    "emergency": ["help", "sos", "emergency", "madad", "udhavi", "sahayam", "problem"]
+  },
+  "sectors": {
+    "tirupati": ["tirupati", "venkateswara", "tirumala"],
+    "vijayawada": ["vijayawada", "durga", "kanaka durga"],
+    "srisailam": ["srisailam", "mallikarjuna", "shiva"],
+    "simhachalam": ["simhachalam", "narasimha"],
+    "annavaram": ["annavaram", "satyanarayana"],
+    "sabarimala": ["sabarimala", "ayyappa"],
+    "madurai_meenakshi": ["madurai", "meenakshi", "amman"],
+    "varanasi_kashi": ["varanasi", "kashi", "vishwanath", "shiva"],
+    "puri_jagannath": ["puri", "jagannath", "jagannatha"],
+    "kedarnath": ["kedarnath", "kedar"],
+    "badrinath": ["badrinath", "badri"],
+    "somnath": ["somnath", "jyotirlinga"]
+  },
+  "overseer": ["overseer", "global", "grid", "all sectors", "mission control"],
+  "languages": [
+    { "id": "TELUGU", "keywords": ["entha", "ekkada", "vundi", "kavali", "eppudu"] },
+    { "id": "HINDI", "keywords": ["kya hai", "kaha hai", "chaiye", "dikhao", "bataye"] },
+    { "id": "TAMIL", "keywords": ["enga", "eppo", "vendum", "irukku", "enna"] }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "tirupati": {
+    "center": [
+      13.6832292,
+      79.3473083
+    ],
+    "display_name": "Sri Venkateswara Swamy Temple, Vimana Pradakshinam, Tirumala, Tirupati (Urban), Tirupati, Andhra Pradesh, 517504, India"
+  },
+  "sabarimala": {
+    "center": [
+      9.4345886,
+      77.0813869
+    ],
+    "display_name": "Sabarimala Ayyappa Swami Temple, Pathinettam Padi, Sabarimala, Konni, Pathanamthitta, Kerala, India"
+  },
+  "vijayawada": {
+    "center": [
+      16.5154058,
+      80.6065339
+    ],
+    "display_name": "kanaka durga temple, Kanaka Durga Temple Ghat Road, Kummaripalem, Vijayawada, Vijayawada (Urban), Krishna, Andhra Pradesh, 520001, India"
+  },
+  "srisailam": {
+    "center": [
+      16.0503482,
+      78.9008675
+    ],
+    "display_name": "Sri Brahmarambha Mallikarjuna Temple Arch, SH5, Srisailam, Nandyal, Andhra Pradesh, 518100, India"
+  },
+  "simhachalam": {
+    "center": [
+      17.7663167,
+      83.2505245
+    ],
+    "display_name": "Sri Varaha Lakshmi Narasimha temple, Simhachalam Trail/Road, Simhachalam, Simhachalam Hill, Visakhapatnam (Rural), Visakhapatnam, Andhra Pradesh, 530028, India"
+  },
+  "annavaram": {
+    "center": [
+      17.2842006,
+      82.4171446
+    ],
+    "display_name": "Annavaram Replica Temple, NH16, Annavaram, Sankhavaram, Kakinada, Andhra Pradesh, 533406, India"
+  },
+  "madurai_meenakshi": {
+    "center": [
+      9.9195433,
+      78.1188334
+    ],
+    "display_name": "Meenakshi Amman Temple, Mela Aadi Veethi, Balarengapuram, Madurai, Madurai South, Madurai, Tamil Nadu, 625001, India"
+  },
+  "varanasi_kashi": {
+    "center": [
+      25.3108219,
+      83.0106679
+    ],
+    "display_name": "Kashi Vishwanath Temple, Tripura Bhairwi, Banaras Ghats, Varanasi, Vārānasi, Varanasi, Uttar Pradesh, 221001, India"
+  },
+  "puri_jagannath": {
+    "center": [
+      19.8047726,
+      85.8180811
+    ],
+    "display_name": "Jagannath Temple, Grand Road, Puri, Swargadwara, Puri, Puri (M), Puri, Odisha, 752001, India"
+  },
+  "kedarnath": {
+    "center": [
+      30.7348954,
+      79.0670255
+    ],
+    "display_name": "Kedarnath Temple Road, Kedarnath, Ukhimath, Rudraprayag, Uttarakhand, India"
+  },
+  "badrinath": {
+    "center": [
+      30.7446884,
+      79.4911584
+    ],
+    "display_name": "Badrinath Badrinarayana Temple, Matamurti - Satopanth Road, Badrinath, Joshimath Tehsil, Chamoli, Uttarakhand, India"
+  },
+  "somnath": {
+    "center": [
+      20.8877607,
+      70.4013906
+    ],
+    "display_name": "Somnath Temple, Somnath Beach Road, Somnath, Veraval, Patan Veraval Taluka, Gir Somnath, Gujarat, 362268, India"
+  }
+}

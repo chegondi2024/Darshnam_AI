@@ -1,0 +1,281 @@
+{
+  "tirupati": [],
+  "sabarimala": [],
+  "vijayawada": [
+    {
+      "id": "vijayawada::hospital",
+      "name": "hospital",
+      "coords": [
+        17.3995348,
+        78.4630345
+      ],
+      "display_name": "Lazarus Hospitals, Mehdi Nawaj Jung Road, Red Hills, Nampally, Ward 75 Red Hills, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Nampally mandal, Hyderabad, Telangana, 500004, India",
+      "type": "hospital"
+    },
+    {
+      "id": "vijayawada::parking",
+      "name": "parking",
+      "coords": [
+        17.4029389,
+        78.46457
+      ],
+      "display_name": "Lakdikapul Road, Red Hills, Nampally, Ward 75 Red Hills, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Khairatabad mandal, Hyderabad, Telangana, 500004, India",
+      "type": "parking"
+    },
+    {
+      "id": "vijayawada::guest house",
+      "name": "guest house",
+      "coords": [
+        17.3956223,
+        78.4715958
+      ],
+      "display_name": "Red Rose Palace, Hajj House Lane, Fateh Maidan, Ward 78 Gunfoundry, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Nampally mandal, Hyderabad, Telangana, 500001, India",
+      "type": "guest_house"
+    },
+    {
+      "id": "vijayawada::bus station",
+      "name": "bus station",
+      "coords": [
+        17.4131333,
+        78.4608519
+      ],
+      "display_name": "Khairatabad, Khairatabad Flyover, Khairatabad, Ward 91 Khairatabad, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Khairatabad mandal, Hyderabad, Telangana, 500004, India",
+      "type": "bus_station"
+    },
+    {
+      "id": "vijayawada::railway station",
+      "name": "railway station",
+      "coords": [
+        17.4038328,
+        78.4635019
+      ],
+      "display_name": "Lakdi-ka-pul, Masjid Mohiuddin Road, Saifabad, Ward 91 Khairatabad, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Khairatabad mandal, Hyderabad, Telangana, 500004, India",
+      "type": "station"
+    }
+  ],
+  "srisailam": [
+    {
+      "id": "srisailam::hospital",
+      "name": "hospital",
+      "coords": [
+        16.0714214,
+        78.9104496
+      ],
+      "display_name": "Community Health Center (CHC) Sundipenta, T. Janardhana Rao Colony Road, Srisailam Project Township, Sundipenta, Srisailam, Nandyal, Andhra Pradesh, 518102, India",
+      "type": "hospital"
+    },
+    {
+      "id": "srisailam::parking",
+      "name": "parking",
+      "coords": [
+        16.0688937,
+        78.8664522
+      ],
+      "display_name": "SH5, Srisailam, Nandyal, Andhra Pradesh, 518100, India",
+      "type": "parking"
+    },
+    {
+      "id": "srisailam::bus station",
+      "name": "bus station",
+      "coords": [
+        16.0446942,
+        78.9169368
+      ],
+      "display_name": "Shikaram Bus Stop, NH765, Thummala Bayalu, Srisailam, Nandyal, Andhra Pradesh, 518102, India",
+      "type": "bus_station"
+    }
+  ],
+  "simhachalam": [],
+  "annavaram": [
+    {
+      "id": "annavaram::hospital",
+      "name": "hospital",
+      "coords": [
+        17.2799819,
+        82.403199
+      ],
+      "display_name": "Government Hospital, Annavaram, APSRTC Annavaram Bus Station  Inner Road, Annavaram, Sankhavaram, Kakinada, Andhra Pradesh, 532440, India",
+      "type": "hospital"
+    },
+    {
+      "id": "annavaram::guest house",
+      "name": "guest house",
+      "coords": [
+        17.276444,
+        82.3999169
+      ],
+      "display_name": "Annavarm Main Road, Annavaram, Sankhavaram, Kakinada, Andhra Pradesh, 533406, India",
+      "type": "guest_house"
+    },
+    {
+      "id": "annavaram::bus station",
+      "name": "bus station",
+      "coords": [
+        17.2803494,
+        82.403694
+      ],
+      "display_name": "APSRTC Bus Station  , Annavaram, APSRTC Annavaram Bus Station  Inner Road, Annavaram, Sankhavaram, Kakinada, Andhra Pradesh, 533406, India",
+      "type": "bus_station"
+    },
+    {
+      "id": "annavaram::railway station",
+      "name": "railway station",
+      "coords": [
+        17.2692085,
+        82.4193912
+      ],
+      "display_name": "Annavaram, Annavaram road, Tondangi, Thondangi, Kakinada, Andhra Pradesh, 533408, India",
+      "type": "station"
+    }
+  ],
+  "madurai_meenakshi": [],
+  "varanasi_kashi": [
+    {
+      "id": "varanasi_kashi::hospital",
+      "name": "hospital",
+      "coords": [
+        25.3118509,
+        83.0085801
+      ],
+      "display_name": "Hindu Sewa Sadan Hospital, Dalmandi Road, Banaras Ghats, Varanasi, Vārānasi, Varanasi, Uttar Pradesh, 221001, India",
+      "type": "hospital"
+    },
+    {
+      "id": "varanasi_kashi::parking",
+      "name": "parking",
+      "coords": [
+        25.2884326,
+        83.0060644
+      ],
+      "display_name": "Assi Ghat Road, Banaras Ghats, Varanasi, Sadar, Varanasi, Uttar Pradesh, 222005, India",
+      "type": "parking"
+    },
+    {
+      "id": "varanasi_kashi::guest house",
+      "name": "guest house",
+      "coords": [
+        25.309968,
+        83.0110713
+      ],
+      "display_name": "Shiva Inn, Tripura Bhairwi, Banaras Ghats, Varanasi, Sadar, Varanasi, Uttar Pradesh, 221001, India",
+      "type": "guest_house"
+    },
+    {
+      "id": "varanasi_kashi::bus station",
+      "name": "bus station",
+      "coords": [
+        25.3096647,
+        83.005093
+      ],
+      "display_name": "Ganga Travels, Luxa Road, Banaras Ghats, Varanasi, Sadar, Varanasi, Uttar Pradesh, 221001, India",
+      "type": "bus_station"
+    },
+    {
+      "id": "varanasi_kashi::railway station",
+      "name": "railway station",
+      "coords": [
+        25.3343367,
+        83.0142751
+      ],
+      "display_name": "Varanasi City, GT Road, Banaras Ghats, Pilokothi, Varanasi, Sadar, Varanasi, Uttar Pradesh, 221001, India",
+      "type": "station"
+    }
+  ],
+  "puri_jagannath": [
+    {
+      "id": "puri_jagannath::hospital",
+      "name": "hospital",
+      "coords": [
+        25.2879707,
+        83.004762
+      ],
+      "display_name": "Alok Health Care Hospital Pvt Ltd, Assi Ghat Road, Banaras Ghats, Varanasi, Vārānasi, Varanasi, Uttar Pradesh, 221005, India",
+      "type": "hospital"
+    },
+    {
+      "id": "puri_jagannath::parking",
+      "name": "parking",
+      "coords": [
+        25.2884326,
+        83.0060644
+      ],
+      "display_name": "Assi Ghat Road, Banaras Ghats, Varanasi, Sadar, Varanasi, Uttar Pradesh, 222005, India",
+      "type": "parking"
+    },
+    {
+      "id": "puri_jagannath::guest house",
+      "name": "guest house",
+      "coords": [
+        25.2873444,
+        83.0053816
+      ],
+      "display_name": "Shree Rangam Paying Guest House, Jagannath Mandir, Banaras Ghats, Varanasi, Vārānasi, Varanasi, Uttar Pradesh, 221001, India",
+      "type": "guest_house"
+    },
+    {
+      "id": "puri_jagannath::bus station",
+      "name": "bus station",
+      "coords": [
+        25.3096647,
+        83.005093
+      ],
+      "display_name": "Ganga Travels, Luxa Road, Banaras Ghats, Varanasi, Sadar, Varanasi, Uttar Pradesh, 221001, India",
+      "type": "bus_station"
+    },
+    {
+      "id": "puri_jagannath::railway station",
+      "name": "railway station",
+      "coords": [
+        25.2634583,
+        82.986968
+      ],
+      "display_name": "DG Corner  Stationery, Radial Road 9, Kabir Colony, Varanasi, Sadar, Varanasi, Uttar Pradesh, 221005, India",
+      "type": "station"
+    }
+  ],
+  "kedarnath": [
+    {
+      "id": "kedarnath::hospital",
+      "name": "hospital",
+      "coords": [
+        30.7245448,
+        79.0698635
+      ],
+      "display_name": "Swami vikenand charitable hospital, Gaurikund Kedarnath Trek, Kedarnath, Ukhimath, Rudraprayag, Uttarakhand, India",
+      "type": "hospital"
+    }
+  ],
+  "badrinath": [],
+  "somnath": [
+    {
+      "id": "somnath::hospital",
+      "name": "hospital",
+      "coords": [
+        20.8935226,
+        70.4022568
+      ],
+      "display_name": "Dr. Sodha Hospital, Ahilyabai Somnath Mandir Road, Somnath, Veraval, Patan Veraval Taluka, Gir Somnath, Gujarat, 362268, India",
+      "type": "hospital"
+    },
+    {
+      "id": "somnath::guest house",
+      "name": "guest house",
+      "coords": [
+        20.8885585,
+        70.4005269
+      ],
+      "display_name": "VIP Atithigruh, Triveni Check Dam Road, Somnath, Veraval, Patan Veraval Taluka, Gir Somnath, Gujarat, 362200, India",
+      "type": "guest_house"
+    },
+    {
+      "id": "somnath::railway station",
+      "name": "railway station",
+      "coords": [
+        20.8957174,
+        70.4080467
+      ],
+      "display_name": "Somnath, NH51, Somnath, Veraval, Patan Veraval Taluka, Gir Somnath, Gujarat, 362200, India",
+      "type": "station"
+    }
+  ]
+}

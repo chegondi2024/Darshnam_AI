@@ -1,0 +1,111 @@
+{
+  "info": {
+    "name": "Darshanam AI - API",
+    "_postman_id": "darshanam-ai-collection",
+    "description": "Collection of main API endpoints for local development",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:5000",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Darshan Advice (GET)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/ai/darshan-advice?sector=tirupati",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api","ai","darshan-advice"
+          ],
+          "query": [
+            { "key": "sector", "value": "tirupati" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Local Intent (POST) /api/ai/local",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"Is prasadam available today?\",\n  \"sector\": \"tirupati\"\n}"
+        },
+        "url": { "raw": "{{baseUrl}}/api/ai/local", "host": ["{{baseUrl}}"], "path": ["api","ai","local"] }
+      }
+    },
+    {
+      "name": "Chat (POST) /api/ai/chat",
+      "request": {
+        "method": "POST",
+        "header": [ { "key": "Content-Type", "value": "application/json" } ],
+        "body": { "mode": "raw", "raw": "{\n  \"prompt\": \"How busy is the main shrine right now?\"\n}" },
+        "url": { "raw": "{{baseUrl}}/api/ai/chat", "host": ["{{baseUrl}}"], "path": ["api","ai","chat"] }
+      }
+    },
+    {
+      "name": "Streaming (POST) /api/ai/stream (test)",
+      "request": {
+        "method": "POST",
+        "header": [ { "key": "Content-Type", "value": "application/json" } ],
+        "body": { "mode": "raw", "raw": "{\n  \"prompt\": \"hello stream\",\n  \"force_mock\": true\n}" },
+        "url": { "raw": "{{baseUrl}}/api/ai/stream", "host": ["{{baseUrl}}"], "path": ["api","ai","stream"] }
+      }
+    },
+    {
+      "name": "Voice Proxy (POST) /api/ai/voice",
+      "request": {
+        "method": "POST",
+        "header": [ { "key": "Content-Type", "value": "application/json" } ],
+        "body": { "mode": "raw", "raw": "{\n  \"text\": \"Where can I store my luggage?\",\n  \"sector\": \"tirupati\"\n}" },
+        "url": { "raw": "{{baseUrl}}/api/ai/voice", "host": ["{{baseUrl}}"], "path": ["api","ai","voice"] }
+      }
+    },
+    {
+      "name": "Recommend POIs (GET)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "{{baseUrl}}/api/ai/recommend-pois?sector=tirupati", "host": ["{{baseUrl}}"], "path": ["api","ai","recommend-pois"], "query": [ { "key": "sector", "value": "tirupati" } ] }
+      }
+    },
+    {
+      "name": "Booking Autofill (POST)",
+      "request": {
+        "method": "POST",
+        "header": [ { "key": "Content-Type", "value": "application/json" } ],
+        "body": { "mode": "raw", "raw": "{\n  \"name\": \"Test Pilgrim\",\n  \"date\": \"2026-06-01\"\n}" },
+        "url": { "raw": "{{baseUrl}}/api/ai/booking-autofill", "host": ["{{baseUrl}}"], "path": ["api","ai","booking-autofill"] }
+      }
+    },
+    {
+      "name": "Booking Helper (GET)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "{{baseUrl}}/api/ai/booking-helper?sector=tirupati", "host": ["{{baseUrl}}"], "path": ["api","ai","booking-helper"], "query": [ { "key": "sector", "value": "tirupati" } ] }
+      }
+    },
+    {
+      "name": "Smart Fill (POST) /api/ai/smart-fill",
+      "request": {
+        "method": "POST",
+        "header": [ { "key": "Content-Type", "value": "application/json" } ],
+        "body": { "mode": "raw", "raw": "{\n  \"prompt\": \"Plan a visit for 3 pilgrims on 2026-06-01 to Tirupati\"\n}" },
+        "url": { "raw": "{{baseUrl}}/api/ai/smart-fill", "host": ["{{baseUrl}}"], "path": ["api","ai","smart-fill"] }
+      }
+    }
+  ]
+}

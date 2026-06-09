@@ -1,0 +1,47 @@
+{
+  "hanuman_chalisa": {
+    "title": "Hanuman Chalisa",
+    "slug": "hanuman_chalisa",
+    "language": "hi",
+    "description": "A devotional hymn to Lord Hanuman (first verse provided).",
+    "text_sample": "श्रीगुरु चरन सरोज रज\nनिज मन मुकुरु सुधारि",
+    "audio_file": "../public/audio/hanuman_chalisa.mp3",
+    "external_links": ["https://en.wikipedia.org/wiki/Hanuman_Chalisa"]
+  },
+  "vishnu_sahasranamam": {
+    "title": "Vishnu Sahasranamam",
+    "slug": "vishnu_sahasranamam",
+    "language": "sa",
+    "description": "Thousand names of Lord Vishnu (sample provided).",
+    "text_sample": "श्रीशुक्लांबरधरं विष्णुं शशिवर्णं चतुर्भुजं",
+    "audio_file": "../public/audio/vishnu_sahasranamam.mp3",
+    "external_links": ["https://en.wikipedia.org/wiki/Vishnu_Sahasranama"]
+  },
+  "suprabhatam": {
+    "title": "Suprabhatam",
+    "slug": "suprabhatam",
+    "language": "sa",
+    "description": "Morning awakening hymn (sample).",
+    "text_sample": "कान्तार्थाय जगदीशं",
+    "audio_file": "../public/audio/suprabhatam.mp3",
+    "external_links": []
+  },
+  "govinda_namalu": {
+    "title": "Govinda Namalu",
+    "slug": "govinda_namalu",
+    "language": "te",
+    "description": "Devotional names and chants to Lord Govinda.",
+    "text_sample": "గోవిందా గోవిందా",
+    "audio_file": "../public/audio/govinda_namalu.mp3",
+    "external_links": []
+  },
+  "lalitha_sahasranamam": {
+    "title": "Lalitha Sahasranamam",
+    "slug": "lalitha_sahasranamam",
+    "language": "sa",
+    "description": "Thousand names of Goddess Lalitha (sample).",
+    "text_sample": "ॐ श्री माता लक्ष्मी नमः",
+    "audio_file": "../public/audio/lalitha_sahasranamam.mp3",
+    "external_links": []
+  }
+}

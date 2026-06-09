@@ -1,0 +1,2533 @@
+{
+  "templeKnowledge": [
+    {
+      "id": "tirupati_temple",
+      "name": "Tirumala Venkateswara Temple",
+      "coordinates": [
+        13.6833,
+        79.3474
+      ],
+      "history": "The history of Tirumala Venkateswara Temple is ancient and deeply revered. While the exact date of its construction is lost in time, historical records mention its existence as early as the 1st century AD. It flourished during the rule of the Pallavas, Cholas, and Pandyas, but reached its pinnacle of glory under the Vijayanagara Empire. Emperor Krishnadevaraya was a great devotee and visited the temple seven times, donating gold, jewelry, and land. In 1715, the Tirupati Laddu was introduced. The temple is one of the richest in the world, managed by the TTD since 1933. The Vimana (dome) is plated with 1,000 kg of pure gold (Ananda Nilayam).",
+      "mythology": "According to the Varaha Purana, Lord Vishnu, in the form of Venkateswara, chose Tirumala (Venkatadri) as his earthly abode in the Kali Yuga to save humanity. He married Goddess Padmavati, a manifestation of Lakshmi. The seven hills represent the seven hoods of the cosmic serpent Adishesha. It is believed that the idol is 'Swayambhu' (self-manifested) and possesses divine energy that has been worshipped for millennia.",
+      "special_facts": "Each day, over 50,000 to 100,000 pilgrims visit the temple. The 'Hundi' (donation box) is legendary for the offerings of hair, gold, and wealth from devotees worldwide.",
+      "darshan_details": {
+        "timings": "Temple opens at 2:30 AM (Suprabhatam). General darshan: 3:00 AM - 9:00 PM. Break: 1:00 PM - 2:00 PM.",
+        "darshan_types": [
+          {
+            "type": "Sarva Darshan (Free)",
+            "wait": "10-24 hours",
+            "cost": "Free"
+          },
+          {
+            "type": "Divya Darshan (Senior/Disabled)",
+            "wait": "2-4 hours",
+            "cost": "Free"
+          },
+          {
+            "type": "Special Entry Darshan (₹300)",
+            "wait": "2-3 hours",
+            "cost": "₹300"
+          },
+          {
+            "type": "Break Darshan",
+            "wait": "1-2 hours",
+            "cost": "₹100 (Slot)"
+          },
+          {
+            "type": "Supadham (VIP)",
+            "wait": "30 min",
+            "cost": "₹5,000+"
+          }
+        ],
+        "dress_code": "Traditional attire mandatory. Men: dhoti/panche with upper cloth or formal trousers with shirt. Women: saree/salwar/churidar. Shorts, sleeveless tops, and jeans NOT allowed.",
+        "dos_and_donts": "DO: Carry valid ID, book online for faster entry, deposit luggage at lockers. DON'T: Carry mobile phones inside sanctum, wear leather items, take photographs inside temple.",
+        "how_to_reach": "Nearest airport: Tirupati (15 km). Railway: Tirupati Junction. Road: APSRTC buses from all major cities. Hill route: Free buses from Alipiri to Tirumala every 5 min.",
+        "accommodation": "TTD provides free dormitories and paid cottages (₹200-₹5000). Book at ttdsevaonline.com. Private hotels available in Tirupati town.",
+        "prasadam": "World-famous Tirupati Laddu (₹50 per laddu, max 6). Vada, Pulihora, Daddojanam, Pongal also available.",
+        "important_sevas": "Suprabhatam (₹220), Thomala Seva (₹2500), Archana (₹200), Kalyanotsavam (₹1000), Sahasra Kalasabhishekam (₹1000)",
+        "transport_layer": {
+          "nearest_railway": "Tirupati Junction (Tpty) - 22 km from Hilltop. Travel time: 45-60 min via ghat road.",
+          "nearest_airport": "Tirupati Airport (Renigunta) - 38 km. Travel time: 75 min.",
+          "bus_services": "APSRTC 'Sapthagiri' buses every 2 mins from Tirupati Bus Stand. Private taxis available from Alipiri.",
+          "internal_movement": "Free TTD 'Dharma Radham' buses operate every 5 mins within Tirumala, covering all major points (VQC, PACs, Temple)."
+        },
+        "food_facilities": {
+          "free_meals": "Unlimited free meals (Annaprasadam) at Matrusree Tarigonda Vengamamba Hall (near VQC), 9 AM - 11 PM daily. Free snacks/milk/coffee provided continuously in VQC compartments.",
+          "paid_food": "TTD Canteens at CRO, Rambagicha, and near the bus stand; private hotels like Adyar Ananda Bhavan and Saravana Bhavan available.",
+          "prasadam_details": "Tirupati Laddu (₹50). Max 4 extra per ticket. Free small laddu provided for Sarva Darshan pilgrims at the exit.",
+          "prasadam_centers": "Main Laddu Complex (North-West of the temple), PAC-1 Counter, and Special Counters near the exit."
+        },
+        "support_layer": {
+          "cloakroom": "Free luggage & mobile counters at PAC 1, 2, 3 and near VQC-1 entrance. Mobiles strictly banned inside temple.",
+          "mobile_policy": "Strictly prohibited inside the VQC and Sanctum. Violators fined and device confiscated.",
+          "medical_help": "24/7 Main Aswini Hospital near the bus stand; emergency clinics at VQC, PAC-1, and Sapthagiri Circle.",
+          "washrooms_water": "Free RO water stations every 100m. Clean public toilets at PACs, Bus Stand, and near the VQC entrance (PAC-4).",
+          "parking": "Massive parking lots at Alipiri (Downhill), and multiple complexes in Tirumala (Mb Road, GNC, and near PACs). Charges: ₹50-₹100 for 24 hours.",
+          "free_bus": "Dharma Radham (Free bus) operates 24/7 inside Tirumala hills, stopping at all major points."
+        },
+        "transport_fares": {
+          "bus_fares": "Tirupati to Tirumala: ₹65 (General), ₹90 (AC). Returns available.",
+          "local_transport": "Shared taxis (₹100-₹150), Auto-rickshaws not allowed on the main hill road (only inside Tirumala town).",
+          "trains_to_from": "Major trains: Sapthagiri Exp (Chennai), Rayalaseema Exp (Hyd), Tirupati-Puri Exp. Stations: Tirupati (Main), Renigunta (Junction)."
+        }
+      },
+      "famous_for": [
+        "The massive Ananda Nilayam (Golden Dome)",
+        "The world-famous Tirupati Laddu",
+        "The sacred hill of Venkatadri",
+        "Highest hair donation ritual"
+      ],
+      "insider_tips": [
+        "Visit on Tuesdays or Wednesdays for relatively shorter queues.",
+        "Use the Alipiri foot-path early in the morning to enjoy the scenic sunrise.",
+        "Book Special Entry Darshan exactly 3 months in advance on the TTD website.",
+        "Free food (Annaprasadam) is available at the massive Matrusree Tarigonda Vengamamba complex."
+      ],
+      "daily_schedule": [
+        {
+          "time": "02:30 AM",
+          "event": "Suprabhatam (Waking up the Lord)"
+        },
+        {
+          "time": "03:30 AM",
+          "event": "Thomala Seva (Flower decoration)"
+        },
+        {
+          "time": "04:30 AM",
+          "event": "Koluvu & Archana"
+        },
+        {
+          "time": "05:30 AM",
+          "event": "First Bell & Naivedyam"
+        },
+        {
+          "time": "07:30 AM",
+          "event": "Sarva Darshan begins"
+        },
+        {
+          "time": "12:00 PM",
+          "event": "Second Bell"
+        },
+        {
+          "time": "06:00 PM",
+          "event": "Night Bell & Naivedyam"
+        },
+        {
+          "time": "11:30 PM",
+          "event": "Ekanta Seva (Bedtime ritual)"
+        }
+      ],
+      "culture_and_traditions": "The temple follows the Vaikhanasa Agama tradition of worship. A unique culture of 'Seva' exists where thousands of volunteers (Srivari Sevakulu) assist pilgrims. The tradition of tonsuring (shaving heads) is a symbolic sacrifice of ego. The 'Laddu' culture is so deep that it has received a GI tag, symbolizing the temple's identity.",
+      "booking_chaos_fix": {
+        "comparison": "₹300 Special Entry → 2-3 hr wait; Sarva Darshan (Free) → 10-24 hr wait; VIP/Supadham → Under 1 hr.",
+        "step_by_step": "1. Visit tirupatibalaji.ap.gov.in. 2. Login with mobile OTP. 3. Check 'Special Entry Darshan' (released 3 months advance). 4. Pick date/slot. 5. Pay & download receipt. 6. For Free Darshan, collect 'SSD Tokens' in Tirupati city early morning (5 AM) to get a fixed slot.",
+        "pro_tip": "Booking 3 months in advance is the ONLY way to guarantee a short wait."
+      },
+      "first_time_navigation": {
+        "entry_point": "Start at Alipiri (Downhill) for Luggage/Security scanning. Uphill, reach VQC-1 (Vaikuntam Queue Complex) for Paid/VIP and VQC-2 for Free darshan.",
+        "route_guide": "Enter via the main Gali Gopuram uphill. Follow blue signs for 'Special Entry ₹300' and yellow signs for 'Sarva Darshan'. VQC-1 is near the main temple; VQC-2 is further back.",
+        "gates": "Main Entry Gate: Mahadwaram. Exit Gate: Vendi Vakili."
+      },
+      "health_survival_kit": {
+        "warnings": "Extreme heat in summer; dehydration common in queue lines. Standing for 10+ hours in VQC causes severe physical strain.",
+        "elderly_advice": "Use 'Divya Darshan' (Senior Citizen) slots (3 PM daily) for much shorter queues and seating facilities. Avoid peak Brahmotsavam days.",
+        "survival_tips": "Carry an empty water bottle (refill inside VQC); wear light cotton clothes; wear slip-on shoes (must remove at entry)."
+      },
+      "mission_strategy": {
+        "best_time_slots": "Best: 10 PM - 2 AM (Night slots often move faster). Avoid: Friday to Sunday (Double the crowd).",
+        "wait_estimation": "Sarva Darshan: 18-24 hrs (Heavy), 8-12 hrs (Medium), 5-8 hrs (Low)."
+      },
+      "common_issues": [
+        {
+          "problem": "Lost Ticket",
+          "solution": "Check SMS/Email for digital copy. Visit the 'TBC' (Ticket Booking Counter) near the CRO office for a duplicate with valid ID."
+        },
+        {
+          "problem": "Missing Darshan Slot",
+          "solution": "Report to the VQC entrance. Depending on crowd, they may allow you in the 'Sarva Darshan' queue or the next available slot."
+        },
+        {
+          "problem": "Medical Emergency in Queue",
+          "solution": "Alert the 'Srivari Sevakulu' (Volunteers) immediately. Every compartment has an emergency exit and first-aid team."
+        },
+        {
+          "problem": "Phone Confiscation",
+          "solution": "Mobiles are strictly banned. If caught, device is confiscated and fine is imposed. Deposit at 'PAC' lockers before entering."
+        }
+      ],
+      "ticket_intelligence": {
+        "online": "ttdsevaonline.com is the ONLY official site. Book 3 months in advance at 10 AM (usually 20th-24th of the month).",
+        "offline": "SSD Tokens (Free) available at Vishnu Nivasam (Railway Station), Srinivasam (Bus Stand), and Bhudevi Complex (Alipiri). Starts 5 AM, limited daily quota."
+      }
+    },
+    {
+      "id": "vijayawada_kanaka_durga",
+      "name": "Kanaka Durga Temple, Vijayawada",
+      "coordinates": [
+        16.5193,
+        80.608
+      ],
+      "history": "The Kanaka Durga Temple is situated on the Indrakeeladri hill on the banks of the Krishna River. Historical inscriptions suggest that the temple has been a major spiritual center for over a thousand years. It is mentioned in the Kalika Purana and various Vedic texts. The current temple complex was renovated and expanded significantly over the centuries by local rulers and the state government. It is the second-largest temple in Andhra Pradesh. During the British era, the temple remained a symbol of cultural resistance and spiritual unity for the Telugu people.",
+      "mythology": "Legend says that Goddess Durga appeared here in her 'Kanaka' (Golden) form to slay the demon Mahishasura. Another legend tells of Arjuna, the Pandava hero, performing intense penance to Lord Shiva on this very hill to obtain the 'Pashupata Astra' (a divine weapon). The hill itself is said to have been formed by the accumulation of the divine power of all the gods to support the Goddess in her battle.",
+      "special_facts": "The 'Vishwa Roopa' darshanam of the Goddess is considered extremely powerful. The temple is famous for its 'Alankarams' during the 10 days of Dasara.",
+      "darshan_details": {
+        "timings": "Temple opens at 6:00 AM. Darshan: 6:00 AM - 12:30 PM, 4:30 PM - 9:00 PM.",
+        "darshan_types": [
+          {
+            "type": "Sarva Darshan (Free)",
+            "wait": "1-3 hours",
+            "cost": "Free"
+          },
+          {
+            "type": "Special Darshan (₹100)",
+            "wait": "30-60 min",
+            "cost": "₹100"
+          },
+          {
+            "type": "VIP Break Darshan",
+            "wait": "15 min",
+            "cost": "₹500"
+          }
+        ],
+        "dress_code": "Traditional attire preferred. Modest clothing required. Shoes must be removed at the base of the hill.",
+        "dos_and_donts": "DO: Climb the Indrakeeladri steps for spiritual merit. DON'T: Litter on the hill, use flash photography.",
+        "how_to_reach": "Nearest airport: Vijayawada/Gannavaram (20 km). Railway: Vijayawada Junction (2 km). Road: Well-connected by NH-16.",
+        "accommodation": "Devasthanam guest houses on the hill. Many hotels at Benz Circle and MG Road. Budget: ₹500-₹3000.",
+        "prasadam": "Pulihora, Laddu, and special Kumkum Prasadam. Free Annadanam (meals) available daily.",
+        "important_sevas": "Abhishekam (₹500), Kumkumarchana (₹200), Sahasranamarchana (₹500), Chandanotsavam (during Dasara)",
+        "transport_layer": {
+          "nearest_railway": "Vijayawada Junction (BZA) - 2.5 km. Travel time: 10 min via auto.",
+          "nearest_airport": "Gannavaram Airport - 21 km. Travel time: 40 min.",
+          "bus_services": "City buses from BZA bus stand every 5 mins to 'Durga Temple' stop. Private taxis available at Benz Circle.",
+          "internal_movement": "Steps (Indrakeeladri) for trek, or Devasthanam free shuttle from hill base to top."
+        },
+        "food_facilities": {
+          "free_meals": "Free Annadanam at Nitya Annadana Hall (Hill Base), 11 AM - 3 PM and 6 PM - 9 PM.",
+          "paid_food": "Small canteens on the hill; major restaurants in One-Town area (1 km).",
+          "prasadam_details": "Pulihora and Laddu (₹20-₹100). Special Kumkum packets available for ₹10.",
+          "prasadam_centers": "Main counters at the hill base and near the temple exit."
+        },
+        "support_layer": {
+          "cloakroom": "Luggage counters at the hill base near the flyover. Mobile lockers available at the temple entrance.",
+          "mobile_policy": "Mobiles allowed on the hill but banned inside the main sanctum.",
+          "medical_help": "First aid center at the Mukha Mandapam; 108 ambulance available at hill base.",
+          "washrooms_water": "RO drinking water available at all queue points. Clean toilets at the hill base bus stand and uphill near the exit.",
+          "parking": "Parking available at the foot of the hill (near Kanaka Durga Nagar). Limited parking for VIPs uphill. Charges: ₹30-₹50.",
+          "free_bus": "Devasthanam free shuttle from hill base (Brahmananda Reddy Park) to top."
+        },
+        "transport_fares": {
+          "bus_fares": "Local bus from Vijayawada Railway Station: ₹15-₹25. Taxis: ₹150-₹200.",
+          "local_transport": "Auto-rickshaws (frequent), Ola/Uber available. Ropeway also connects downhill to hilltop (₹60).",
+          "trains_to_from": "Major trains: Satavahana Exp, Pinakini Exp, Howrah Mail. Station: Vijayawada Jn (BZA)."
+        }
+      },
+      "famous_for": [
+        "The powerful Swayambhu idol of Kanaka Durga",
+        "Spectacular views of Krishna River",
+        "Teppotsavam during Dasara",
+        "Indrakeeladri Hill"
+      ],
+      "insider_tips": [
+        "The view of the Krishna River from the hill base during sunset is spectacular.",
+        "Special queues for senior citizens and physically challenged are available near the main entrance.",
+        "Dasara (Navaratri) is the busiest time; expect 5-10 hour waits if not booked in advance."
+      ],
+      "daily_schedule": [
+        {
+          "time": "04:00 AM",
+          "event": "Suprabhata Seva"
+        },
+        {
+          "time": "05:00 AM",
+          "event": "Balabhogam & Archana"
+        },
+        {
+          "time": "06:00 AM",
+          "event": "Dharma Darshanam begins"
+        },
+        {
+          "time": "12:30 PM",
+          "event": "Maha Naivedyam"
+        },
+        {
+          "time": "04:00 PM",
+          "event": "Darshanam resumes"
+        },
+        {
+          "time": "09:00 PM",
+          "event": "Pavalimpu Seva (Temple Closes)"
+        }
+      ],
+      "culture_and_traditions": "The temple is a symbol of 'Shakti' culture. During Dasara, the Goddess is decorated in various forms (Alankarams) representing different stages of feminine power. The culture of 'Kumkumarchana' is very prominent here, where women pray for the well-being of their families.",
+      "booking_chaos_fix": {
+        "comparison": "Special Darshan (₹100) → 30-60 min; Sarva Darshan (Free) → 2-4 hrs; Dasara Peak → 8-12 hrs.",
+        "step_by_step": "1. Visit kanakadurgamma.org. 2. Book 'Seeghra Darshanam' online. 3. Reach the hill base (Arjuna Street) 30 min before slot. 4. Show mobile ticket at the Flyover entrance.",
+        "pro_tip": "Book the ₹100 ticket even on weekends to avoid Indrakeeladri's steep heat."
+      },
+      "first_time_navigation": {
+        "entry_point": "Arjuna Street (Hill Base). Use the Lift or Ropeway if elderly. Walkers take Indrakeeladri steps.",
+        "route_guide": "Follow the 'Flyover' route for cars/buses. Queue starts at the Mukha Mandapam.",
+        "gates": "Main Entrance: Mahagopuram. Exit: Lower Indrakeeladri."
+      },
+      "health_survival_kit": {
+        "warnings": "Steep steps can cause breathlessness; high humidity near Krishna river.",
+        "elderly_advice": "Use the Lift facility (₹10) or Ropeway (₹60) to avoid the 300+ steps.",
+        "survival_tips": "Hydrate at Krishna river base before climbing; wear traditional cotton attire."
+      },
+      "mission_strategy": {
+        "best_time_slots": "6 AM - 8 AM (Morning calm) or 7 PM - 9 PM (Temple glow).",
+        "wait_estimation": "Normal: 1-3 hrs. Festivals: 5-10 hrs."
+      },
+      "common_issues": [
+        {
+          "problem": "Steps Fatigue",
+          "solution": "Use the free Devasthanam shuttle or the ₹10 lift near the main flyover."
+        },
+        {
+          "problem": "Rain in Queue",
+          "solution": "The queue line is mostly covered, but carry a small umbrella for the open patches near the exit."
+        }
+      ],
+      "ticket_intelligence": {
+        "online": "Book via kanakadurgamma.org for Seeghra Darshan (₹100/₹300).",
+        "offline": "Current booking counters at the hill base near the flyover entrance."
+      }
+    },
+    {
+      "id": "srisailam_temple",
+      "name": "Srisailam Mallikarjuna Swamy Temple",
+      "coordinates": [
+        16.0733,
+        78.8683
+      ],
+      "history": "Srisailam is a historic center of Shiva worship mentioned in the Mahabharata and Skanda Purana. The temple architecture is a masterpiece of the Vijayanagara and Kakatiya styles. The massive outer wall, known as the 'Prakaram', is 20 feet high and features thousands of stone carvings depicting soldiers, elephants, and mythological scenes. Great saints like Adi Shankaracharya and various Nayanars have visited and composed hymns here. The temple is unique as it is both a Jyotirlinga (for Shiva) and a Shakti Peetha (for Parvati), making it a rare 'Siddha Kshetra'.",
+      "mythology": "Lord Shiva and Goddess Parvati settled here to stay close to their son Kartikeya (Skanda), who was performing penance on the Kraunja Hill nearby. Shiva took the name 'Mallikarjuna' (white jasmine) and Parvati became 'Bhramaramba' (the goddess of bees). Legend says that Parvati took the form of a thousand bees to slay the demon Arunasura, who had a boon that no human or animal could kill him.",
+      "special_facts": "The Pathala Ganga river at the base of the hill is accessible by 852 stone steps or a ropeway. It is believed that the temple's main lingam is one of the oldest in India.",
+      "darshan_details": {
+        "timings": "Temple opens at 4:30 AM. Darshan: 6:00 AM - 1:00 PM, 2:00 PM - 9:00 PM.",
+        "darshan_types": [
+          {
+            "type": "Sarva Darshan (Free)",
+            "wait": "1-2 hours",
+            "cost": "Free"
+          },
+          {
+            "type": "Special Darshan (₹100)",
+            "wait": "30-60 min",
+            "cost": "₹100"
+          },
+          {
+            "type": "Abhishekam Darshan",
+            "wait": "20 min",
+            "cost": "₹500"
+          }
+        ],
+        "dress_code": "Traditional attire preferred. Both men and women should dress modestly.",
+        "dos_and_donts": "DO: Visit Pathala Ganga and Sakshi Ganapathi. DON'T: Swim in Pathala Ganga unsupervised, enter forest areas.",
+        "how_to_reach": "Nearest airport: Hyderabad (210 km). Railway: Markapur Road (90 km). Road: APSRTC buses from Hyderabad (5 hrs) and Vijayawada (6 hrs).",
+        "accommodation": "Devasthanam cottages (₹300-₹2000). APTDC Haritha Hotel. Private lodges in Srisailam town.",
+        "prasadam": "Special Srisailam Laddu, Pulihora, and sacred Vibhuti (holy ash).",
+        "important_sevas": "Sparsha Darshan (₹500), Maha Shivaratri Abhishekam (₹1000), Kumkumarchana to Bhramaramba (₹200)",
+        "transport_layer": {
+          "nearest_railway": "Markapur Road (MRK) - 90 km. Travel time: 2.5 hours via forest road.",
+          "nearest_airport": "Hyderabad Airport (RGIA) - 210 km. Travel time: 5 hours.",
+          "bus_services": "APSRTC forest-route buses from Hyderabad and Vijayawada. Night travel through the forest is restricted (9 PM - 6 AM).",
+          "internal_movement": "Ropeway and 852 steps to Pathala Ganga. Local share autos available between major shrines."
+        },
+        "food_facilities": {
+          "free_meals": "Free Annadanam at the Srisailam Devasthanam Annadana Hall, 11 AM - 3 PM and 7 PM - 10 PM.",
+          "paid_food": "APTDC Haritha Restaurant and several private hotels near the temple complex.",
+          "prasadam_details": "Special Srisailam Laddu (₹20) and Vibhuti prasadam.",
+          "prasadam_centers": "Main counters located near the entrance gopuram."
+        },
+        "support_layer": {
+          "cloakroom": "Main cloakroom near the temple entry. Footwear must be deposited at the hill base.",
+          "mobile_policy": "Mobiles not allowed in the main sanctum but allowed in the outer complex.",
+          "medical_help": "Devasthanam Hospital on the main road; emergency oxygen available for elders.",
+          "washrooms_water": "Pure drinking water plants (RO) available throughout the temple area. Clean toilets at PACs and near the bus stand.",
+          "parking": "Ample parking at PACs and near the Ropeway station. Charges: ₹40-₹60.",
+          "free_bus": "Internal shuttles connect the bus stand, ropeway, and main temple entrance."
+        },
+        "transport_fares": {
+          "bus_fares": "Markapur to Srisailam: ₹150. Hyderabad to Srisailam: ₹450-₹600.",
+          "local_transport": "Shared autos (₹20), Taxis for forest tours available.",
+          "trains_to_from": "Major trains: Amaravati Exp, Prasanthi Exp. Station: Markapur Road (MRK)."
+        }
+      },
+      "famous_for": [
+        "Combination of Jyotirlinga and Shakti Peetha",
+        "Ancient Shiva Temple on Srisailam Dam",
+        "Patalaganga Ropeway",
+        "Nallamala Forest Drive"
+      ],
+      "insider_tips": [
+        "Take the ropeway to Pathala Ganga for a unique view of the dam and the Krishna river.",
+        "Sakshi Ganapathi is traditionally the first stop; it's believed he keeps a record of your visit.",
+        "Monsoon season (July-September) makes the surrounding Nallamala forest lush and beautiful."
+      ],
+      "daily_schedule": [
+        {
+          "time": "04:30 AM",
+          "event": "Suprabhatam"
+        },
+        {
+          "time": "05:00 AM",
+          "event": "Maha Mangala Aarti"
+        },
+        {
+          "time": "06:30 AM",
+          "event": "Free Darshan starts"
+        },
+        {
+          "time": "01:00 PM",
+          "event": "Temple Break"
+        },
+        {
+          "time": "05:30 PM",
+          "event": "Pradosha Pooja (Evening)"
+        },
+        {
+          "time": "10:00 PM",
+          "event": "Ekantha Seva"
+        }
+      ],
+      "culture_and_traditions": "Srisailam represents a unique fusion of Shaivite and Shakta cultures. It is one of the few places where 'Lingarchana' (worship of Shiva) and 'Shakti Peetha' (worship of the Divine Mother) coexist in the same complex. The culture of the Chenchu tribes, who are considered the original guardians of the forest temple, is still honored in rituals.",
+      "booking_chaos_fix": {
+        "comparison": "Abhishekam (₹500+) → Priority; Special (₹100) → 1 hr; Free → 2-4 hrs.",
+        "step_by_step": "1. Visit srisailadevasthanam.org. 2. Book Sparsha Darshan (touching lingam) weeks ahead. 3. Report at PAC near the main gate. 4. Carry printed receipt & original ID.",
+        "pro_tip": "Sparsha Darshan is limited; if not available, book Abhishekam for similar proximity."
+      },
+      "first_time_navigation": {
+        "entry_point": "Central Bus Stand area. Queue starts at the South Gopuram.",
+        "route_guide": "Visit Sakshi Ganapathi (3km away) FIRST as per tradition. Then reach the main temple complex. Pathala Ganga is reached via Ropeway or 850 steps downhill.",
+        "gates": "Entry: South Gate (Dakshina Dwaram). Exit: West Gate."
+      },
+      "health_survival_kit": {
+        "warnings": "Dense forest area; monkey menace near temple gates. Night travel on ghat roads is restricted (9 PM - 6 AM).",
+        "elderly_advice": "Use the battery cars for internal movement. Avoid Patalaganga steps if you have knee issues; use the Ropeway.",
+        "survival_tips": "Carry electrolytes for the forest drive. Keep food items hidden from monkeys."
+      },
+      "mission_strategy": {
+        "best_time_slots": "Tuesday/Wednesday (Mid-week lows). Early morning 5 AM for peaceful vibes.",
+        "wait_estimation": "Normal: 2-3 hrs. Somavaram/Shivaratri: 8-15 hrs."
+      },
+      "common_issues": [
+        {
+          "problem": "Forest Road Closure",
+          "solution": "The road to Srisailam closes at 9:00 PM and reopens at 6:00 AM. Ensure you cross the entry points before 9 PM to avoid being stuck in the forest."
+        },
+        {
+          "problem": "Monkey Menace",
+          "solution": "Keep all food items and plastic bags inside your backpack. Don't show food to monkeys near the temple entrance."
+        }
+      ],
+      "ticket_intelligence": {
+        "online": "srisailadevasthanam.org. Sparsha Darshan (touching the Lingam) is limited and must be booked 2-3 weeks ahead.",
+        "offline": "Offline counters available at the temple entrance for ₹100 Seeghra Darshan."
+      }
+    },
+    {
+      "id": "simhachalam_temple",
+      "name": "Simhachalam Varaha Lakshmi Narasimha Temple",
+      "coordinates": [
+        17.7664,
+        83.2505
+      ],
+      "history": "Simhachalam is an 11th-century architectural marvel built primarily by the Eastern Ganga Dynasty. King Narasimhadeva I (who also built the Konark Sun Temple) is credited with its current stone structure. The temple displays a blend of Orissan (Kalinga) and Dravidian styles. It was a major center for the Sri Vaishnava tradition, especially under the influence of Ramanujacharya. Historical records show that the temple was highly patronized by the Gajapati kings of Odisha and later the Vijayanagara emperors.",
+      "mythology": "The temple is dedicated to the 'Varaha Narasimha' form of Lord Vishnu—a hybrid of the Boar and Lion avatars. According to mythology, this is the exact spot where Vishnu saved his devotee Prahlad from the demon-king Hiranyakashipu. After killing the demon, the Lord's anger was so intense that the gods prayed to him to cool down. He then manifested in this peaceful combined form, which is kept cooled by layers of sandalwood paste year-round.",
+      "special_facts": "The 'Nijaroopa Darshanam' (viewing the true form without sandalwood) happens only once a year on Akshaya Tritiya. The temple's 'Kalyana Mandapam' has 96 carved pillars, each with a unique design.",
+      "darshan_details": {
+        "timings": "Temple opens at 5:00 AM. Darshan: 6:00 AM - 12:00 PM, 4:00 PM - 8:00 PM.",
+        "darshan_types": [
+          {
+            "type": "Sarva Darshan (Free)",
+            "wait": "30-90 min",
+            "cost": "Free"
+          },
+          {
+            "type": "Special Darshan",
+            "wait": "15-30 min",
+            "cost": "₹50"
+          }
+        ],
+        "dress_code": "Traditional attire recommended. Modest clothing required.",
+        "dos_and_donts": "DO: Visit on Akshaya Tritiya for Nijaroopa Darshanam. DON'T: Touch the sandalwood-coated idol.",
+        "how_to_reach": "Nearest airport: Visakhapatnam (15 km). Railway: Simhachalam station (2 km). Road: City buses from Vizag.",
+        "accommodation": "Devasthanam guest house. Many hotels in Visakhapatnam city (15 km).",
+        "prasadam": "Special Simhachalam Laddu and Pulihora.",
+        "important_sevas": "Kalyanotsavam (₹500), Abhishekam (₹300), Chandanotsavam (annual - Akshaya Tritiya)",
+        "transport_layer": {
+          "nearest_railway": "Simhachalam Railway Station - 4 km. Vizag Junction - 18 km.",
+          "nearest_airport": "Visakhapatnam Airport (VTZ) - 15 km. Travel time: 35 min.",
+          "bus_services": "Vizag City Bus No. 6A from RTC Complex every 10 mins. Hill-climb buses every 5 mins from the base.",
+          "internal_movement": "Free shuttle buses from the Hill Base (Toli Pavancha) to the temple top for senior citizens."
+        },
+        "food_facilities": {
+          "free_meals": "Free meals at the Simhachalam Annadana Hall near the temple kitchen, 12 PM - 2 PM.",
+          "paid_food": "Small eateries at the hill top and Vizag city restaurants at the base.",
+          "prasadam_details": "Simhachalam Laddu and Pulihora (₹20-₹50). Sandalwood paste distributed during specific sevas.",
+          "prasadam_centers": "Uphill counters near exit and downhill near the bus stand."
+        },
+        "support_layer": {
+          "cloakroom": "Free locker facility at the hilltop. Phone deposit is mandatory before entering the Q-complex.",
+          "mobile_policy": "Strictly prohibited inside the stone-carved complex.",
+          "medical_help": "First aid unit at the hill top; major hospitals within 5 km in Visakhapatnam.",
+          "washrooms_water": "Public toilets and drinking water taps near the Kalyana Mandapam. Clean facilities at downhill bus stand.",
+          "parking": "Downhill parking (massive); limited uphill parking for cars. Charges: ₹30-₹50.",
+          "free_bus": "Devasthanam buses shuttle pilgrims from downhill to uphill every 10 mins."
+        },
+        "transport_fares": {
+          "bus_fares": "Visakhapatnam to Simhachalam: ₹20-₹40. Taxis: ₹400-₹600.",
+          "local_transport": "City buses (No. 6A), Auto-rickshaws, Ola/Uber available.",
+          "trains_to_from": "Major trains: Godavari Exp, Coromandel Exp. Station: Visakhapatnam Jn (VSKP)."
+        }
+      },
+      "famous_for": [
+        "The unique Varaha Lakshmi Narasimha idol",
+        "Chandanotsavam (Nijaroopa Darshanam)",
+        "The legend of Prahlada",
+        "Ancient Odishan-style architecture"
+      ],
+      "insider_tips": [
+        "Climb the 525 steps for a spiritually fulfilling experience and great views of Vizag.",
+        "Try the 'Kalyana Mandapam' area for peaceful meditation among the 96 carved pillars.",
+        "The temple is significantly cooler inside than the coastal Vizag humidity due to stone construction."
+      ],
+      "daily_schedule": [
+        {
+          "time": "05:00 AM",
+          "event": "Suprabhatam"
+        },
+        {
+          "time": "06:00 AM",
+          "event": "Nitya Kalyanam"
+        },
+        {
+          "time": "07:30 AM",
+          "event": "Sarva Darshanam"
+        },
+        {
+          "time": "11:30 AM",
+          "event": "Rajabhogam"
+        },
+        {
+          "time": "04:30 PM",
+          "event": "Evening Darshan"
+        },
+        {
+          "time": "08:30 PM",
+          "event": "Pavalimpu Seva"
+        }
+      ],
+      "culture_and_traditions": "The temple follows the Sri Vaishnava tradition. A unique culture here is the 'Sandalwood Paste' tradition, where the deity is covered in sandalwood year-round to represent peaceful meditation. The architectural culture is a mix of Chola and Kalinga styles, with 96 carved pillars that are world-renowned.",
+      "common_issues": [
+        {
+          "problem": "Humidity & Stairs",
+          "solution": "Vizag is humid. Wear light cotton. Use the Devasthanam free shuttle to avoid the steep hill climb if you have knee issues."
+        },
+        {
+          "problem": "Sandalwood Paste Distribution",
+          "solution": "Sandalwood paste (Chandan) is distributed only after specific sevas. Don't touch the paste on the idol; it is sacred and protected."
+        }
+      ],
+      "ticket_intelligence": {
+        "online": "simhachalam.org for special sevas and Kalyanam.",
+        "offline": "Current booking counters at the hill base (Toli Pavancha)."
+      }
+    },
+    {
+      "id": "annavaram_temple",
+      "name": "Annavaram Satyanarayana Swamy Temple",
+      "coordinates": [
+        17.2797,
+        82.4042
+      ],
+      "history": "The temple at Annavaram was built in the late 19th century (1891) by Raja I.V. Ramanarayanam, the Zamindar of Gorsa and Kirlampudi. Though relatively modern compared to ancient temples, it has quickly become one of the most visited shrines in India. The design of the temple is unique, resembling a chariot with wheels, following the 'Vastu' principles of a human body. The shrine is located on the Ratnagiri hill, which offers a panoramic view of the surrounding lush greenery and the Pampa River reservoir.",
+      "mythology": "The deity is Lord Veera Venkata Satyanarayana Swamy. 'Anina Varam' means the place where desired boons are granted. The presiding deity is a manifestation of the Trimurti: the base represents Lord Brahma, the middle Lord Shiva, and the top Lord Vishnu. The 'Satyanarayana Vratam' performed here is believed to be the most effective way to attain peace and prosperity in the Kali Yuga, as mentioned in the Reva Khanda of Skanda Purana.",
+      "special_facts": "The Annavaram Prasadam is world-famous for its distinct wheat-rava base and rich ghee flavor. Thousands of marriages are performed in the temple premises every year.",
+      "darshan_details": {
+        "timings": "Temple opens at 5:00 AM. Darshan: 5:30 AM - 1:00 PM, 3:00 PM - 9:00 PM.",
+        "darshan_types": [
+          {
+            "type": "Sarva Darshan (Free)",
+            "wait": "30-60 min",
+            "cost": "Free"
+          },
+          {
+            "type": "Seeghra Darshan (₹50)",
+            "wait": "15-20 min",
+            "cost": "₹50"
+          },
+          {
+            "type": "Satyanarayana Vratam",
+            "wait": "Scheduled",
+            "cost": "₹150-₹500"
+          }
+        ],
+        "dress_code": "Traditional attire preferred. Remove footwear at the hill base.",
+        "dos_and_donts": "DO: Perform Satyanarayana Vratam for family prosperity. DON'T: Skip the scenic Ratnagiri hill walk.",
+        "how_to_reach": "Nearest airport: Rajahmundry (60 km). Railway: Tuni (25 km) or Samalkot (30 km). Road: NH-16 buses from Vizag and Vijayawada.",
+        "accommodation": "Devasthanam cottages (₹200-₹1500). Private lodges near hill base.",
+        "prasadam": "Famous Annavaram Prasadam (wheat-rava laddu with ghee), Pulihora, Pongal.",
+        "important_sevas": "Satyanarayana Vratam (₹150-₹500), Kalyanotsavam (₹500), Abhishekam (₹200)",
+        "transport_layer": {
+          "nearest_railway": "Annavaram Railway Station (ANV) - 2 km from hill base. Travel time: 5 min by auto.",
+          "nearest_airport": "Rajahmundry Airport - 80 km. Travel time: 2 hours.",
+          "bus_services": "All NH-16 buses (Vizag-Vijayawada route) stop at Annavaram. Frequent APSRTC services.",
+          "internal_movement": "Paved road to the top (Ratnagiri Hill). Taxis and autos charge ₹50-₹100 per trip."
+        },
+        "food_facilities": {
+          "free_meals": "Free Annaprasadam for all Vratam ticket holders and general pilgrims at the Ratnagiri Annadana Hall.",
+          "paid_food": "The world-famous Annavaram Wheat-Rava Prasadam is sold at multiple counters (₹20/cup). Private hotels at hill base.",
+          "prasadam_details": "Unique Annavaram Wheat-Rava Laddu is a must-try. Pulihora also available.",
+          "prasadam_centers": "Main counters on the hill top near the Vratam halls and at the hill base office."
+        },
+        "support_layer": {
+          "cloakroom": "Free luggage deposit at the Vratam Hall and the main temple entrance.",
+          "mobile_policy": "Mobiles allowed on the hill; restricted inside the Vratam halls and sanctum.",
+          "medical_help": "Small dispensary at the hill top; private clinics at the hill base town.",
+          "washrooms_water": "Multiple water fountains and public restrooms along the Ratnagiri steps and near the Vratam halls.",
+          "parking": "Parking available at the hill base (near the entrance) and a smaller lot at the hill top. Charges: ₹30-₹50.",
+          "free_bus": "Internal transport (Auto/Taxi) connects the railway station to the hill top for a nominal fee."
+        },
+        "transport_fares": {
+          "bus_fares": "Tuni to Annavaram: ₹20-₹30. Kakinada to Annavaram: ₹50-₹80.",
+          "local_transport": "Auto-rickshaws (frequent), Taxis available for Ratnagiri hill climb (₹100).",
+          "trains_to_from": "Major trains: Janmabhoomi Exp, Ratnachal Exp, Simhadri Exp. Station: Annavaram (ANV)."
+        }
+      },
+      "famous_for": [
+        "The unique Wheat-Rava Prasadam",
+        "Satyanarayana Vratam batches",
+        "Ratnagiri Hill scenic views",
+        "Chariot-style temple architecture"
+      ],
+      "insider_tips": [
+        "The wheat-rava prasadam here is unique to this temple; try to get it fresh after the morning Vratam.",
+        "There is a road that goes right up to the temple if you want to avoid the steps.",
+        "Combined tickets for Vratam and Darshan are available at the base office."
+      ],
+      "daily_schedule": [
+        {
+          "time": "05:00 AM",
+          "event": "Suprabhatam"
+        },
+        {
+          "time": "06:00 AM",
+          "event": "Mass Vratam batches begin"
+        },
+        {
+          "time": "09:00 AM",
+          "event": "Special Darshan batches"
+        },
+        {
+          "time": "12:30 PM",
+          "event": "Maha Naivedyam"
+        },
+        {
+          "time": "04:00 PM",
+          "event": "Evening Vratam batches"
+        },
+        {
+          "time": "09:00 PM",
+          "event": "Ekanta Seva"
+        }
+      ],
+      "culture_and_traditions": "Annavaram is the global center for the 'Satyanarayana Vratam' culture. It is a 'Vrata Kshetra' where thousands of families come together to perform the same ritual simultaneously. The culture emphasizes family bonding, gratitude, and the pursuit of truth ('Satya').",
+      "common_issues": [
+        {
+          "problem": "Vratam Hall Confusion",
+          "solution": "There are multiple Vratam halls. Check your ticket for the specific hall number (e.g., Rama, Krishna, or Satyanarayana Hall)."
+        },
+        {
+          "problem": "Prasadam Expiry",
+          "solution": "The wheat-rava prasadam is rich in ghee and fresh. Consume within 24-48 hours for best taste."
+        }
+      ],
+      "ticket_intelligence": {
+        "online": "annavaramdevasthanam.nic.in. Book Vratam tickets 1-2 days ahead during auspicious marriage seasons.",
+        "offline": "Combined Vratam + Darshan tickets (₹150/₹500) available at the hill base office."
+      }
+    },
+    {
+      "id": "sabarimala_temple",
+      "name": "Sabarimala Ayyappa Temple",
+      "coordinates": [
+        9.4326,
+        77.091
+      ],
+      "history": "Sabarimala is situated deep within the Periyar Tiger Reserve in the Western Ghats. The temple's history is linked to the royal family of Pandalam. It was a remote forest shrine for centuries until it gained massive popularity in the 20th century. The temple has faced multiple reconstructions, notably after a fire in 1950. It remains one of the few temples in India that is open to people of all castes and creeds, symbolizing universal brotherhood, though it follows strict seasonal opening periods (Mandala and Makaravilakku).",
+      "mythology": "Lord Ayyappa is the 'Manikandan', the son of Lord Shiva and Mohini (the female avatar of Vishnu). He was born to defeat the demoness Mahishi. After completing his earthly mission, he meditated at Sabarimala to bless his devotees. The 18 steps leading to the sanctum represent the 5 Indriyas (senses), the 8 Ragas (passions), the 3 Gunas (qualities), and Vidya and Avidya (knowledge and ignorance).",
+      "special_facts": "Pilgrims must carry the 'Irumudikettu' on their heads and observe 41 days of strict celibacy and vegetarianism. The 'Makara Jyothi' celestial light appears on the Ponnambalamedu hill on January 14th every year.",
+      "darshan_details": {
+        "timings": "Temple opens during Mandala Season (Nov 15 - Dec 26) and Makaravilakku (Jan 14). Daily: 4:00 AM - 11:00 PM during season.",
+        "darshan_types": [
+          {
+            "type": "Free Darshan",
+            "wait": "3-12 hours (peak season)",
+            "cost": "Free"
+          },
+          {
+            "type": "Virtual Queue Booking",
+            "wait": "1-3 hours",
+            "cost": "Free (online slot)"
+          }
+        ],
+        "dress_code": "Black or blue dhoti/mundu for men. Women should wear modest traditional attire. All pilgrims must carry Irumudikettu.",
+        "dos_and_donts": "DO: Observe 41-day Vratam before visit, carry Irumudikettu, trek barefoot from Pamba. DON'T: Women aged 10-50 traditionally do not visit, consume non-veg or alcohol during Vratam.",
+        "how_to_reach": "Nearest airport: Cochin (160 km). Railway: Chengannur (90 km). Road: KSRTC buses to Pamba from all Kerala cities. Trek 5 km from Pamba to Sannidhanam.",
+        "accommodation": "Devaswom Board lodges at Pamba and Sannidhanam. Nilackal parking area has facilities. Book via sabarimala.kerala.gov.in.",
+        "prasadam": "Aravana (sweet offering made with jaggery), Appam (rice cake). Sacred Vibhuti and holy water.",
+        "important_sevas": "Neyyabhishekam (ghee offering, ₹250), Pushpabhishekam (₹100), Athazha Pooja, Harivarasanam (night closing hymn)",
+        "transport_layer": {
+          "nearest_railway": "Chengannur (CNGR) - 90 km. Kottayam - 120 km. Travel time: 3-4 hours by bus/taxi.",
+          "nearest_airport": "Cochin International (COK) - 160 km. Trivandrum - 170 km.",
+          "bus_services": "KSRTC 'Sabari Services' from all major Kerala towns directly to Pamba. Private vehicles allowed only up to Nilackal.",
+          "internal_movement": "Strictly by foot (5 km trek) from Pamba to Sannidhanam. Doli/Mules available for elderly/physically challenged."
+        },
+        "food_facilities": {
+          "free_meals": "Annadanam available at the Sannidhanam Annadana Hall (run by Devaswom Board), serving breakfast, lunch, and dinner.",
+          "paid_food": "Small tea stalls and hotels at Neelimala, Appachimedu, and Sannidhanam. Prices regulated by Devaswom Board.",
+          "prasadam_details": "Aravana Payasam (₹80) and Appam (₹40). These can be booked online and collected at Sannidhanam.",
+          "prasadam_centers": "Special collection counters at Sannidhanam near the Malikappuram temple."
+        },
+        "support_layer": {
+          "cloakroom": "Cloakrooms available at Pamba and Sannidhanam. Do not carry valuables on the trek.",
+          "mobile_policy": "Photography and mobile use strictly banned at the 18 steps and sanctum.",
+          "medical_help": "Health centers at Pamba, Neelimala, and Sannidhanam. Oxygen parlors on the trekking route.",
+          "washrooms_water": "Drinking water points (medicinal water/Chukku Vellam) available all along the trekking path. Clean toilets at Pamba and Sannidhanam.",
+          "parking": "Strictly Nilackal (Base camp). Pilgrims must take KSRTC 'Chain' bus to Pamba. Charges: ₹100/day.",
+          "free_bus": "No free bus; KSRTC Chain Bus from Nilackal to Pamba costs ₹40-₹60."
+        },
+        "transport_fares": {
+          "bus_fares": "Pamba to Chengannur: ₹120-₹150. Pamba to Kottayam: ₹150-₹200.",
+          "local_transport": "Shared taxis at Pamba; Trekking is the only way to the temple.",
+          "trains_to_from": "Major trains: Kerala Exp, Sabari Exp, Venad Exp. Stations: Chengannur (CNGR), Kottayam (KTYM)."
+        }
+      },
+      "famous_for": [
+        "The 18 sacred steps (Pathinettam Padi)",
+        "Makaravilakku celestial light",
+        "Harivarasanam hymn",
+        "The arduous 5km forest trek"
+      ],
+      "insider_tips": [
+        "The Virtual Queue booking is mandatory during peak season; book it weeks in advance.",
+        "Carry a small medical kit for the 5km trek from Pamba.",
+        "The Erumely 'Petta Thullal' (ritual dance) is a must-experience part of the pilgrimage culture."
+      ],
+      "daily_schedule": [
+        {
+          "time": "04:00 AM",
+          "event": "Nirmalya Darshanam"
+        },
+        {
+          "time": "04:30 AM",
+          "event": "Neyyabhishekam begins"
+        },
+        {
+          "time": "01:00 PM",
+          "event": "Temple Closes (Afternoon)"
+        },
+        {
+          "time": "04:00 PM",
+          "event": "Temple Reopens"
+        },
+        {
+          "time": "06:30 PM",
+          "event": "Deeparadhana"
+        },
+        {
+          "time": "11:00 PM",
+          "event": "Harivarasanam (Night Closing)"
+        }
+      ],
+      "culture_and_traditions": "Sabarimala represents a culture of extreme discipline (Vratam) and equality. Pilgrims call each other 'Ayyappa' or 'Swami', removing all distinctions of status or caste. The 'Irumudikettu' culture symbolizes the soul's journey carrying its karma to the divine.",
+      "booking_chaos_fix": {
+        "comparison": "Virtual Queue (Free) → Mandatory for 1-3 hr entry; Spot Booking → 5-10 hr wait.",
+        "step_by_step": "1. Visit sabarimalaonline.org. 2. Register with Photo ID. 3. Book a 'Virtual Queue' slot (Free). 4. Download PDF. 5. Show at Pamba and Sannidhanam verification points.",
+        "pro_tip": "Booking the Virtual Queue is the ONLY way to avoid the massive 12-hour queues at Marakkoottam."
+      },
+      "first_time_navigation": {
+        "entry_point": "Pamba Base Camp. Start trekking via Neelimala or Swami Ayyappan Road.",
+        "route_guide": "Swami Ayyappan Road is wider and easier for first-timers. Reach Sannidhanam, verify VQ ticket, then climb the 18 steps.",
+        "gates": "Main Gate: Pathinettam Padi (18 Steps). Exit: Flyover towards Malikappuram."
+      },
+      "health_survival_kit": {
+        "warnings": "High physical strain during 5km uphill trek; steep inclines at Appachimedu. Cardiac issues common.",
+        "elderly_advice": "Use 'Doli' service (man-carried chairs) from Pamba (₹2000-₹3000). Carry essential medicines & keep sugar levels stable.",
+        "survival_tips": "Drink 'Chukku Vellam' (ginger water) provided on path; take frequent breaks; carry a walking stick."
+      },
+      "mission_strategy": {
+        "best_time_slots": "Early morning 4 AM or Late night 9 PM (during Makara Jyothi season, all times are crowded).",
+        "wait_estimation": "Peak: 12-18 hrs. Normal: 4-6 hrs."
+      },
+      "common_issues": [
+        {
+          "problem": "Virtual Queue Verification",
+          "solution": "Keep a physical printout or a clear offline screenshot of your VQ ticket. Network is patchy at Pamba/Sannidhanam."
+        },
+        {
+          "problem": "Trek Injury",
+          "solution": "Medical oxygen parlors and cardiac clinics are available at Neelimala and Appachimedu. Alert any police officer for emergency Doli (Chair) transport."
+        }
+      ],
+      "ticket_intelligence": {
+        "online": "sabarimalaonline.org. Virtual Queue is mandatory for entry. Registration requires a valid Aadhar or ID proof.",
+        "offline": "Spot booking available at Nilackal and Pamba for non-peak days, but highly unreliable during Mandala season."
+      }
+    },
+    {
+      "id": "madurai_meenakshi",
+      "name": "Meenakshi Amman Temple, Madurai",
+      "coordinates": [
+        9.9195,
+        78.1193
+      ],
+      "history": "Madurai is one of the oldest continuously inhabited cities in the world, and the Meenakshi temple is its soul. The current structure was largely built between 1623 and 1655 AD by the Nayak rulers, though the foundations are ancient. It was ransacked by Malik Kafur in the 14th century but restored to its former glory by the Vijayanagara and Nayak dynasties. The temple is a masterpiece of Dravidian architecture, featuring 14 gopurams (towers), the tallest of which is 52 meters high. The entire city is designed around the temple in the shape of a lotus.",
+      "mythology": "Goddess Meenakshi was a warrior princess born to the Pandya King Malayadwaja. She had three breasts and was told the third would disappear when she met her true love. This happened when she met Lord Sundareshwar (Shiva) in Varanasi. Their wedding in Madurai is celebrated annually as the 'Chithirai Thiruvizha', attracting millions. Meenakshi is considered the queen of Madurai, and even today, the first puja of the day is offered to her before Sundareshwar.",
+      "special_facts": "The 'Hall of Thousand Pillars' (Aayiram Kaal Mandapam) actually has 985 exquisitely carved pillars. The 'Golden Lily Tank' (Porthamarai Kulam) is where ancient Tamil poets used to test their literary works.",
+      "darshan_details": {
+        "timings": "Temple opens at 5:00 AM. General darshan: 5:00 AM - 12:30 PM, 4:00 PM - 10:00 PM.",
+        "darshan_types": [
+          {
+            "type": "Free Darshan",
+            "wait": "1-3 hours",
+            "cost": "Free"
+          },
+          {
+            "type": "Special Entry",
+            "wait": "30-45 min",
+            "cost": "₹100"
+          }
+        ],
+        "dress_code": "Strict traditional attire. Men: Dhoti/Pajama. Women: Saree/Churidar with dupatta. No shorts, jeans, or sleeveless tops.",
+        "dos_and_donts": "DO: Marvel at the ceiling frescoes, visit the museum. DON'T: Carry mobile phones inside (must deposit at lockers outside).",
+        "how_to_reach": "Nearest airport: Madurai (10 km). Railway: Madurai Junction (2 km). Road: Walkable from Periyar Bus Stand.",
+        "accommodation": "Birla Vishram PAC, Devasthanam guest houses, and numerous hotels around the temple complex.",
+        "prasadam": "Special Ladoo, Puliyodarai (Tamarind Rice), and Sweet Pongal.",
+        "important_sevas": "Pallaarai Pooja (Night closing ceremony), Navagraha Archana, Sahasranama Archana.",
+        "transport_layer": {
+          "nearest_railway": "Madurai Junction (MDU) - 2 km. Travel time: 10 min.",
+          "nearest_airport": "Madurai Airport (IXM) - 12 km. Travel time: 30 min.",
+          "bus_services": "Frequent city buses and share autos from Mattuthavani and Periyar bus stands to 'Temple' stop.",
+          "internal_movement": "The temple complex is massive; battery-operated cars are available for the elderly near the East tower."
+        },
+        "food_facilities": {
+          "free_meals": "Free Annadanam at the temple hall, 11:30 AM - 1:30 PM.",
+          "paid_food": "Numerous traditional mess and hotels around the 4 Masi streets surrounding the temple. Murugan Idli Shop is famous.",
+          "prasadam_details": "Special Temple Laddu, Puliyodarai, and Sweet Pongal (₹30-₹60).",
+          "prasadam_centers": "Counters inside the temple complex near the East and South towers."
+        },
+        "support_layer": {
+          "cloakroom": "Safe deposit lockers at the East and South towers for bags and electronics.",
+          "mobile_policy": "Mobiles strictly prohibited inside the temple; must be deposited at the counters.",
+          "medical_help": "First aid clinic at the temple office; major city hospitals within 2 km.",
+          "washrooms_water": "RO drinking water stations inside the complex near the Golden Lily tank. Toilets at East and South gopuram entries.",
+          "parking": "Dedicated parking for cars and bikes at the East Tower complex. Charges: ₹50-₹80.",
+          "free_bus": "Battery-operated cars available for the elderly between major towers for a nominal fee."
+        },
+        "transport_fares": {
+          "bus_fares": "Local bus to Madurai Junction: ₹10-₹20. Auto-rickshaw to station: ₹100.",
+          "local_transport": "Auto-rickshaws, Share autos, and Ola/Uber available throughout Madurai city.",
+          "trains_to_from": "Major trains: Vaigai Exp, Pandian Exp, Pearl City Exp. Station: Madurai Jn (MDU)."
+        }
+      },
+      "famous_for": [
+        "The 1000-pillar hall (Aayiram Kaal Mandapam)",
+        "Stunning ceiling frescoes",
+        "Tallest Dravidian Gopurams",
+        "Meenakshi-Sundareshwar Wedding"
+      ],
+      "insider_tips": [
+        "The Pallaarai Pooja (9:00 PM) where Shiva is carried to Meenakshi's chamber is a beautiful, intimate ritual.",
+        "Hire a certified guide to explain the complex carvings in the Hall of Thousand Pillars.",
+        "Eat at the traditional 'Murugan Idli Shop' near the temple for authentic Madurai food culture."
+      ],
+      "daily_schedule": [
+        {
+          "time": "05:00 AM",
+          "event": "Thiruvanandal Pooja"
+        },
+        {
+          "time": "06:30 AM",
+          "event": "Meenakshi Amman Abhishekam"
+        },
+        {
+          "time": "12:30 PM",
+          "event": "Noon Pooja & Closing"
+        },
+        {
+          "time": "04:00 PM",
+          "event": "Reopening"
+        },
+        {
+          "time": "07:00 PM",
+          "event": "Golden Chariot Procession"
+        },
+        {
+          "time": "09:00 PM",
+          "event": "Pallaarai Pooja"
+        }
+      ],
+      "culture_and_traditions": "Madurai is the 'Athens of the East', and its culture is centered on Goddess Meenakshi. It's a matriarchal spiritual culture where the Goddess is the queen. The city's 'Lotus' layout and the Sangam literary heritage are deeply intertwined with the temple's daily life.",
+      "common_issues": [
+        {
+          "problem": "Dress Code Rejection",
+          "solution": "Security is strict. If you are wearing jeans or shorts, you can buy/rent a dhoti at the small shops near the East tower entrance."
+        },
+        {
+          "problem": "Mobile Locker Queues",
+          "solution": "The mobile deposit counters can have long lines. It's best to leave your phone at your hotel or in your car if possible."
+        }
+      ],
+      "ticket_intelligence": {
+        "online": "maduraimeenakshi.org. Only Special Darshan (₹100) and specific Pujas can be booked.",
+        "offline": "Special Entry (₹100) counters located inside the temple near the main sanctum entrance."
+      }
+    },
+    {
+      "id": "varanasi_kashi_vishwanath",
+      "name": "Kashi Vishwanath Temple, Varanasi",
+      "coordinates": [
+        25.3109,
+        83.0107
+      ],
+      "history": "Varanasi (Kashi) is the spiritual capital of India. The Kashi Vishwanath temple has been the target of multiple invasions throughout history, most notably being destroyed by Qutb-ud-din Aibak and later Aurangzeb, who built the Gyanvapi Mosque on its site. The current temple was built in 1780 by the Maratha monarch, Maharani Ahilyabai Holkar of Indore. In 1835, Maharaja Ranjit Singh of Punjab donated 1,000 kg of pure gold to plate the temple's domes. Recently, the Kashi Vishwanath Corridor project has transformed the temple area, creating a wide pedestrian path from the Ganga river to the temple.",
+      "mythology": "Kashi is the city of Lord Shiva, believed to be resting on his Trident. It is said that at the time of Pralaya (universal destruction), Shiva holds Kashi aloft. The temple houses one of the 12 Jyotirlingas, representing the infinite pillar of light that Shiva manifested to settle a dispute between Brahma and Vishnu. A dip in the nearby Manikarnika Ghat followed by a visit to the temple is believed to grant 'Moksha' or liberation from the cycle of rebirth.",
+      "special_facts": "The temple's 'Sapta Rishi Aarti' is a unique ritual performed by seven priests simultaneously. The city is home to over 2,000 temples and 88 ghats.",
+      "darshan_details": {
+        "timings": "Temple opens at 2:30 AM (Mangala Aarti). General Darshan: 4:00 AM - 11:00 PM.",
+        "darshan_types": [
+          {
+            "type": "Free Darshan",
+            "wait": "1-4 hours",
+            "cost": "Free"
+          },
+          {
+            "type": "Sugam Darshan",
+            "wait": "30 min",
+            "cost": "₹300"
+          }
+        ],
+        "dress_code": "Modest traditional clothing. Revealing clothes strictly prohibited.",
+        "dos_and_donts": "DO: Experience the Kashi Vishwanath Corridor, take a dip in the Ganga. DON'T: Carry electronic devices inside.",
+        "how_to_reach": "Nearest airport: Lal Bahadur Shastri (25 km). Railway: Varanasi Junction / Banaras. Road: E-rickshaws to Dashashwamedh Ghat.",
+        "accommodation": "Mumukshu Bhawan, Kashi Vishwanath Temple Trust accommodations, and hundreds of river-view guest houses.",
+        "prasadam": "Bel Patra, peda, and sacred ash (Bhasma).",
+        "important_sevas": "Mangala Aarti (₹500), Sapta Rishi Aarti, Rudrabhishekam (₹300-₹5000 depending on type).",
+        "transport_layer": {
+          "nearest_railway": "Varanasi Junction (BSB) - 4 km. Banaras (BSBS) - 6 km.",
+          "nearest_airport": "Lal Bahadur Shastri Airport (VNS) - 25 km. Travel time: 60-90 min.",
+          "bus_services": "E-rickshaws are the main transport within the city. City buses to Dashashwamedh Ghat available from the station.",
+          "internal_movement": "The Kashi Vishwanath Corridor provides a wide, clean pedestrian path from the Ganga Ghats to the temple."
+        },
+        "food_facilities": {
+          "free_meals": "Free meals at the Temple Trust Annakshetra near the Corridor area, 12 PM - 3 PM.",
+          "paid_food": "Street food culture of Kashi (Kachori, Lassi) is famous; several hotels in the Godowlia area.",
+          "prasadam_details": "Bel Patra, peda, and sacred Ganga water.",
+          "prasadam_centers": "Official trust counters within the Kashi Vishwanath Corridor."
+        },
+        "support_layer": {
+          "cloakroom": "Free high-tech lockers in the Kashi Vishwanath Corridor complex for all belongings.",
+          "mobile_policy": "Mobiles and all electronics strictly banned inside the temple; lockers provided.",
+          "medical_help": "Medical center within the Corridor complex; 24/7 helpdesk available.",
+          "washrooms_water": "Clean restrooms and drinking water stations throughout the Corridor. Public toilets at Dashashwamedh Ghat.",
+          "parking": "Parking available at Godowlia (Multi-level) and near the Varanasi Cantt station. Charges: ₹40/hour.",
+          "free_bus": "Battery-operated rickshaws available for the elderly within the Corridor area."
+        },
+        "transport_fares": {
+          "bus_fares": "Varanasi Junction to Godowlia: ₹20 (E-rickshaw). Airport taxi: ₹800-₹1200.",
+          "local_transport": "E-rickshaws (frequent), Cycle rickshaws in narrow lanes, Ola/Uber available.",
+          "trains_to_from": "Major trains: Shiv Ganga Exp, Vande Bharat, Kashi Vishwanath Exp. Station: Varanasi Jn (BSB)."
+        }
+      },
+      "famous_for": [
+        "The Golden Temple of Lord Shiva",
+        "Ganga Aarti at Dashashwamedh Ghat",
+        "Kashi Vishwanath Corridor",
+        "The ancient 'Galis' of Banaras"
+      ],
+      "insider_tips": [
+        "The Mangala Aarti (2:30 AM) is a transformative experience but requires booking days in advance.",
+        "Take a boat ride at sunrise to see the 'Subah-e-Banaras' culture along the ghats.",
+        "Walking through the narrow 'galis' (lanes) is the best way to soak in the ancient Kashi vibe."
+      ],
+      "daily_schedule": [
+        {
+          "time": "02:30 AM",
+          "event": "Mangala Aarti"
+        },
+        {
+          "time": "04:00 AM",
+          "event": "General Darshan starts"
+        },
+        {
+          "time": "11:30 AM",
+          "event": "Bhog Aarti"
+        },
+        {
+          "time": "07:00 PM",
+          "event": "Sapta Rishi Aarti"
+        },
+        {
+          "time": "09:00 PM",
+          "event": "Shringar Aarti"
+        },
+        {
+          "time": "11:00 PM",
+          "event": "Shayan Aarti (Closing)"
+        }
+      ],
+      "culture_and_traditions": "Kashi culture is the culture of 'Moksha' and 'Ananda'. It's the only city believed to exist on Shiva's trident, outside the boundaries of the earth. The Ganga Aarti culture at Dashashwamedh Ghat is a grand celebration of light and life.",
+      "booking_chaos_fix": {
+        "comparison": "Sugam Darshan (₹300) → 30-45 min; General (Free) → 2-4 hrs; Aarti booking → VIP Access.",
+        "step_by_step": "1. Visit shrikashivishwanath.org. 2. Select 'Sugam Darshan' or 'Aarti'. 3. Fill pilgrim details. 4. Collect physical ticket at the helpdesk near Gate 4.",
+        "pro_tip": "Book Mangala Aarti (2:30 AM) at least 1 month advance for the most powerful experience."
+      },
+      "first_time_navigation": {
+        "entry_point": "Gate No. 4 (Main Temple Entry) or the Ganga Gate (via the new Corridor from the river).",
+        "route_guide": "Use the new Kashi Vishwanath Corridor to walk directly from the river to the temple. Avoid narrow lanes (Galis) if you are claustrophobic.",
+        "gates": "Gate 4: VIP/Sugam. Gate 2: General. Ganga Gate: Direct from river."
+      },
+      "health_survival_kit": {
+        "warnings": "Heat and overcrowding in narrow lanes; heavy walking required (2-3 km).",
+        "elderly_advice": "Use the newly installed escalators and elevators in the Corridor to reach the temple from the river level.",
+        "survival_tips": "Wear easy-to-remove footwear; carry minimal electronics (phones are banned & lockers have long queues)."
+      },
+      "mission_strategy": {
+        "best_time_slots": "12 PM - 2 PM (Noon gap) or 9 PM (Night glow). Avoid Mondays (Extremely crowded).",
+        "wait_estimation": "Normal: 2-3 hrs. Monday: 5-8 hrs."
+      },
+      "common_issues": [
+        {
+          "problem": "Queue in Narrow Lanes",
+          "solution": "Avoid the narrow 'Galis' for queueing; use the new Kashi Vishwanath Corridor entrance (Gate 4) for a much wider and organized experience."
+        },
+        {
+          "problem": "Unauthorized Guides",
+          "solution": "Only hire guides with official Temple Trust IDs. Avoid people promising 'Direct Darshan' for cash outside the temple."
+        }
+      ],
+      "ticket_intelligence": {
+        "online": "shrikashivishwanath.org. Sugam Darshan (₹300) is the best way to avoid the Galis.",
+        "offline": "Helpdesks at Gate 4 and near the Ganga entrance provide physical copies of online tickets."
+      }
+    },
+    {
+      "id": "puri_jagannath",
+      "name": "Jagannath Temple, Puri",
+      "coordinates": [
+        19.8049,
+        85.8179
+      ],
+      "history": "Built in the 12th century by King Anantavarman Chodaganga Deva of the Eastern Ganga Dynasty, the Jagannath Temple is a pinnacle of Kalinga architecture. It is part of the original Char Dham pilgrimage. The temple complex is surrounded by two massive rectangular walls—the Kurma Bhedha and the Meghadana. For centuries, the temple has been a center of the Bhakti movement. Unlike other temples, the main deities here are made of wood (Neem) rather than stone or metal, and are ceremoniously replaced every 12 to 19 years in a secret ritual known as 'Nabakalebara'.",
+      "mythology": "Lord Jagannath is a form of Lord Krishna (Vishnu). The legend says that the original 'Blue Stone' idol (Nilamadhav) disappeared and was later found as a floating log in the sea by King Indradyumna. The divine architect Vishwakarma took the form of an old carpenter to carve the idols on the condition that he would not be disturbed. When the queen opened the door early, the carpenter vanished, leaving the idols without hands and feet, which is how they are worshipped today.",
+      "special_facts": "The temple kitchen is the largest in the world, feeding up to 100,000 people daily. The cooking is done in earthen pots stacked seven high; miraculously, the pot at the top cooks first.",
+      "darshan_details": {
+        "timings": "Temple opens at 5:00 AM. Darshan: 5:30 AM - 1:00 PM, 4:00 PM - 11:30 PM. (Times vary during rituals).",
+        "darshan_types": [
+          {
+            "type": "General Darshan",
+            "wait": "1-3 hours",
+            "cost": "Free"
+          },
+          {
+            "type": "Parimanik Darshan",
+            "wait": "Varies",
+            "cost": "₹50 (Near Sanctum)"
+          }
+        ],
+        "dress_code": "Traditional attire preferred. Only Hindus are allowed inside the main temple.",
+        "dos_and_donts": "DO: Consume Mahaprasad from the Ananda Bazaar. DON'T: Carry leather items, mobile phones, or wear shoes inside.",
+        "how_to_reach": "Nearest airport: Bhubaneswar (60 km). Railway: Puri Railway Station (3 km). Road: Connected via NH-316.",
+        "accommodation": "Niladri Bhakta Niwas, Gundicha Bhakta Niwas, and many seaside resorts along the Golden Beach.",
+        "prasadam": "Mahaprasad (Abhada) featuring 56 items (Chhappan Bhog) cooked without onion or garlic.",
+        "important_sevas": "Rath Yatra (Annual), Besha (Daily attires of the deities).",
+        "transport_layer": {
+          "nearest_railway": "Puri Railway Station - 3 km. Travel time: 10 min.",
+          "nearest_airport": "Biju Patnaik Airport (BBI), Bhubaneswar - 60 km. Travel time: 1.5 hours.",
+          "bus_services": "Frequent OSRTC and private buses from Bhubaneswar and Cuttack to Puri Bus Stand.",
+          "internal_movement": "Cycle rickshaws and battery autos are common. Vehicles are not allowed on the Bada Danda (Grand Road) near the temple."
+        },
+        "food_facilities": {
+          "free_meals": "The world's largest kitchen serves Mahaprasad (Abhada). While not strictly free, it is highly affordable at the Ananda Bazaar.",
+          "paid_food": "Seaside hotels and local Odiya thali restaurants along the beach road.",
+          "prasadam_details": "56 types of Mahaprasad (Chhappan Bhog) cooked in earthen pots.",
+          "prasadam_centers": "Ananda Bazaar inside the temple complex is the only official center."
+        },
+        "support_layer": {
+          "cloakroom": "Cloakrooms available at all four gates (Dwaras); Singhadwara is the busiest.",
+          "mobile_policy": "Mobiles, leather items, and cameras strictly prohibited inside the complex.",
+          "medical_help": "Government Hospital near the temple; 24/7 ambulances on Grand Road.",
+          "washrooms_water": "Public amenities available at the Bada Danda complex. RO water inside temple near North gate.",
+          "parking": "Dedicated parking near the Puri Railway Station and Malatipatpur Bus Stand. Charges: ₹50/day.",
+          "free_bus": "Free shuttles sometimes operate from Malatipatpur to the Grand Road during festivals."
+        },
+        "transport_fares": {
+          "bus_fares": "Bhubaneswar to Puri: ₹100-₹150. Auto from station to temple: ₹100.",
+          "local_transport": "Cycle rickshaws, Battery autos, Ola/Uber available in Puri.",
+          "trains_to_from": "Major trains: Purushottam Exp, Puri-Howrah Exp, Tapaswini Exp. Station: Puri (PURI)."
+        }
+      },
+      "famous_for": [
+        "The world-famous Rath Yatra",
+        "The massive temple kitchen (Mahaprasad)",
+        "The Sudarshana Chakra atop the temple",
+        "The Golden Beach of Puri"
+      ],
+      "insider_tips": [
+        "Visit the Ananda Bazaar around 2 PM to get the freshest Mahaprasad.",
+        "The flag at the top of the temple miraculously always flies against the wind; look out for the priest climbing to change it daily.",
+        "Puri's 'Swargadwar' beach culture is a unique blend of spiritual finality and seaside relaxation."
+      ],
+      "daily_schedule": [
+        {
+          "time": "05:00 AM",
+          "event": "Dwara Phita (Door opening)"
+        },
+        {
+          "time": "06:30 AM",
+          "event": "Mangala Alati"
+        },
+        {
+          "time": "11:00 AM",
+          "event": "Madhyanha Dhupa (Noon Meal)"
+        },
+        {
+          "time": "06:00 PM",
+          "event": "Sandhya Alati"
+        },
+        {
+          "time": "09:00 PM",
+          "event": "Bada Singhara (Night Attire)"
+        },
+        {
+          "time": "11:30 PM",
+          "event": "Pahuda (Closing)"
+        }
+      ],
+      "culture_and_traditions": "Puri Jagannath culture is the culture of 'Darubrahma' (God in wood). It's a highly egalitarian culture where the Lord is treated as a living king who falls ill, recovers, and travels to his aunt's house during Rath Yatra. The 'Chhappan Bhog' (56 dishes) culture is unmatched.",
+      "booking_chaos_fix": {
+        "comparison": "Parimanik (₹50) → Close access; General (Free) → 1-3 hrs; Rath Yatra → No temple entry.",
+        "step_by_step": "1. Visit shreejagannatha.in. 2. Currently, only 'Parimanik' (offline) and special sevas have cost. 3. For Mahaprasad, reach Ananda Bazaar directly inside. No pre-booking needed.",
+        "pro_tip": "Reach the temple at 5 AM for 'Mangala Alati' to see the Lord before the crowds surge."
+      },
+      "first_time_navigation": {
+        "entry_point": "Singhadwara (Lion Gate) - Main East entrance.",
+        "route_guide": "Enter via Singhadwara, climb the 22 steps (Baisi Pahacha). Visit the 'Kitchen' first if you want to see the pots, then move towards the 'Jagamohan'.",
+        "gates": "Main: Singhadwara (East). Others: Vyaghradwara (West), Hastidwara (North), Ashwadwara (South)."
+      },
+      "health_survival_kit": {
+        "warnings": "Humidity is extremely high; 22 steps can be slippery; long standing hours in narrow wooden corridors.",
+        "elderly_advice": "Use the North Gate (Hastidwara) for a less crowded entry. Battery rickshaws operate from Grand Road to the temple base.",
+        "survival_tips": "Drink plenty of coconut water on Grand Road. Wear simple cotton clothes; no shoes allowed within 500m of the temple."
+      },
+      "mission_strategy": {
+        "best_time_slots": "1 PM - 4 PM (Afternoon lull while deities 'rest').",
+        "wait_estimation": "Normal: 1-2 hrs. Weekend: 3-5 hrs."
+      }
+    },
+    {
+      "id": "kedarnath_temple",
+      "name": "Kedarnath Temple",
+      "coordinates": [
+        30.7352,
+        79.0669
+      ],
+      "history": "Kedarnath is the most remote of the four Char Dham sites, located at 11,755 feet in the Himalayas. The current stone temple is believed to have been revived by Adi Shankaracharya in the 8th century, though the site has been sacred for thousands of years. The structure is built of massive, evenly cut grey stone slabs. The temple has survived extreme weather, avalanches, and the devastating 2013 floods. It remains closed for six months every winter, during which the deity's symbolic idol is brought down to Ukhimath.",
+      "mythology": "After the Kurukshetra war, the Pandavas sought Lord Shiva to atone for their sins. Shiva, wanting to avoid them, took the form of a bull and hid at Kedarnath. When Bheema spotted him and tried to catch him, the bull dived into the ground. Bheema managed to catch the hump, which remained on the surface as the conical lingam worshipped today. The other parts of the bull appeared at four other places (Tungnath, Rudranath, Madmaheshwar, and Kalpeshwar), together forming the 'Panch Kedar'.",
+      "special_facts": "There is no motorable road to Kedarnath; pilgrims must trek 16 km from Gaurikund or take a helicopter. The 'Bhairav Nath' temple nearby is believed to protect the main shrine during the winter months.",
+      "darshan_details": {
+        "timings": "Open May to November only. Daily: 4:00 AM - 3:00 PM, 5:00 PM - 9:00 PM.",
+        "darshan_types": [
+          {
+            "type": "General Darshan",
+            "wait": "2-6 hours",
+            "cost": "Free"
+          },
+          {
+            "type": "Priority Darshan",
+            "wait": "1-2 hours",
+            "cost": "Varies (VIP slips)"
+          }
+        ],
+        "dress_code": "Warm winter clothing is essential. Traditional attire preferred.",
+        "dos_and_donts": "DO: Acclimatize, carry medical kits. DON'T: Trek at night, ignore weather warnings.",
+        "how_to_reach": "Nearest airport: Jolly Grant, Dehradun (238 km). Railway: Rishikesh (216 km). Road: Drive to Sonprayag/Gaurikund, then 16km trek or heli-service.",
+        "accommodation": "GMVN tents and dormitories at Base Camp, private lodges at Gaurikund and Linchauli.",
+        "prasadam": "Peda, Bel Patra, and Himalayan herbs.",
+        "important_sevas": "Maha Abhishek (₹4300), Rudrabhishek (₹1300), Sampoorna Aarti (₹1500).",
+        "transport_layer": {
+          "nearest_railway": "Rishikesh - 216 km. Haridwar - 240 km.",
+          "nearest_airport": "Jolly Grant Airport, Dehradun - 238 km.",
+          "bus_services": "Buses from Rishikesh/Haridwar to Sonprayag. Shuttles from Sonprayag to Gaurikund.",
+          "internal_movement": "16 km trek from Gaurikund. Helicopter services from Phata, Sirsi, and Guptkashi (pre-booking required)."
+        },
+        "food_facilities": {
+          "free_meals": "Langar/Bhandara organized by various trusts at Kedarnath base camp during the season.",
+          "paid_food": "Basic meals (Dal-Chawal, Maggi) available at GMVN and local huts along the trekking route.",
+          "prasadam_details": "Dry fruits, Bhasma, and sacred thread.",
+          "prasadam_centers": "Counters near the temple exit and at the base camp."
+        },
+        "support_layer": {
+          "cloakroom": "Limited locker facilities at the temple complex and base camp.",
+          "mobile_policy": "Mobiles allowed for photos outside; prohibited inside the sanctum.",
+          "medical_help": "Medical relief centers every 2-3 km on the trek; emergency air evacuation available.",
+          "washrooms_water": "Public toilets and drinking water available at base camp and trekking waypoints (Linchauli/Bheembali).",
+          "parking": "Parking strictly at Sonprayag. Shuttles to Gaurikund. Charges: ₹100/day.",
+          "free_bus": "No free bus; Government shuttles from Sonprayag to Gaurikund cost ₹30."
+        },
+        "transport_fares": {
+          "bus_fares": "Rishikesh to Sonprayag: ₹500-₹800. Helicopter (Phata to Kedar): ₹2500-₹4000 (one way).",
+          "local_transport": "Mules/Ponies: ₹2500-₹5000. Doli/Palki: ₹8000-₹15000 for the trek.",
+          "trains_to_from": "Major trains: Yoga Exp, Hemkunt Exp, Shatabdi (to Haridwar). Stations: Rishikesh, Haridwar."
+        }
+      },
+      "famous_for": [
+        "One of the highest Jyotirlingas",
+        "Surviving the 2013 Himalayan Tsunami",
+        "Breath-taking views of Kedar Dome",
+        "The arduous spiritual trek"
+      ],
+      "insider_tips": [
+        "The 16km trek is strenuous; mules and doli are available, but helicopters are the fastest (book months ahead).",
+        "Weather can change in minutes; always carry a high-quality raincoat and thermal layers.",
+        "Stay at least one night at the base camp to witness the morning sunlight hitting the snow-capped Kedar peak."
+      ],
+      "daily_schedule": [
+        {
+          "time": "04:00 AM",
+          "event": "Maha Abhishek Seva"
+        },
+        {
+          "time": "06:00 AM",
+          "event": "Dharma Darshan begins"
+        },
+        {
+          "time": "03:00 PM",
+          "event": "Temple Break"
+        },
+        {
+          "time": "05:00 PM",
+          "event": "Evening Aarti"
+        },
+        {
+          "time": "08:30 PM",
+          "event": "Shayan Aarti (Closing)"
+        }
+      ],
+      "culture_and_traditions": "Kedarnath culture is one of extreme devotion and resilience in the face of nature. The 'Panch Kedar' tradition links it to the Pandavas. The culture of the 'Rawals' (priests) from South India serving in the far North is a testament to India's spiritual unity.",
+      "booking_chaos_fix": {
+        "comparison": "Helicopter (₹8000 round trip) → No trek; Trek (Free) → 16km / 6-10 hrs; Pony (₹2500) → 4-6 hrs.",
+        "step_by_step": "1. Visit registrationandtrekking.uttarakhand.gov.in (Mandatory). 2. Book Heli at heliyatra.irctc.co.in (very hard to get). 3. Reach Sonprayag for biometric verification.",
+        "pro_tip": "If you don't have a Heli ticket, start the trek from Gaurikund at 4 AM sharp to reach before sunset."
+      },
+      "first_time_navigation": {
+        "entry_point": "Sonprayag (Base) -> Gaurikund (Trek start).",
+        "route_guide": "Follow the 'Paved Path'. Avoid shortcuts (steep/dangerous). Use 'Linchauli' as a midway resting point.",
+        "gates": "Main Temple Entrance. Exit towards the 'Bhairav Nath' temple trail."
+      },
+      "health_survival_kit": {
+        "warnings": "Oxygen levels are low (Altitude Sickness); Extreme cold after 4 PM; High physical strain on heart.",
+        "elderly_advice": "Only attempt if medically fit. Use Helicopter or Doli. Carry portable oxygen canisters (available at medical camps).",
+        "survival_tips": "Acclimatize at Guptkashi/Phata for 1 day. Carry high-calorie food (chocolates/nuts)."
+      },
+      "mission_strategy": {
+        "best_time_slots": "Early morning 5 AM (Brahma Muhurta) for clear views and shorter lines.",
+        "wait_estimation": "Peak Season: 5-8 hrs. Mid-season: 2-3 hrs."
+      },
+      "common_issues": [
+        {
+          "problem": "Altitude Sickness",
+          "solution": "Don't rush the trek. If you feel dizzy, stop at Bheembali or Linchauli medical camps. Drink plenty of water but avoid heavy meals."
+        },
+        {
+          "problem": "Pony/Mule Scams",
+          "solution": "Always book ponies at the official 'Prepaid' counter in Sonprayag/Gaurikund to avoid overcharging."
+        }
+      ],
+      "ticket_intelligence": {
+        "online": "Registration is MANDATORY at registrationandtrekking.uttarakhand.gov.in. Heli tickets MUST be booked at heliyatra.irctc.co.in.",
+        "offline": "Biometric registration counters available at Haridwar and Rishikesh for those who missed online registration."
+      }
+    },
+    {
+      "id": "badrinath_temple",
+      "name": "Badrinath Temple",
+      "coordinates": [
+        30.7433,
+        79.4938
+      ],
+      "history": "Badrinath is a major pilgrimage center for Vaishnavites and one of the four Char Dham sites. It is located in the Nanda Devi Biosphere Reserve. The temple was originally a Buddhist shrine until Adi Shankaracharya converted it into a Hindu temple in the 8th century. He discovered the black stone idol of Lord Badrinarayan in the Alaknanda River and installed it in a cave. The present temple was built by the Kings of Garhwal in the 17th century. The temple architecture features a colorful facade that resembles a Buddhist vihara.",
+      "mythology": "The word 'Badrinath' comes from 'Badri' (Jujube/Indian Berry). Legend says that Lord Vishnu performed intense penance here. To protect him from the harsh sun, Goddess Lakshmi took the form of a giant Badri tree and shaded him. Pleased by her devotion, Vishnu named the place 'Badrikashram'. Another legend says the Alaknanda river split into twelve channels here to reduce its force so that the earth could sustain its flow.",
+      "special_facts": "The Tapt Kund hot springs just outside the temple remain at a constant 45°C despite being surrounded by snow-capped mountains. The priests of Badrinath (Rawals) traditionally hail from the Nambudiri Brahmin community of Kerala.",
+      "darshan_details": {
+        "timings": "Open May to November only. Daily: 4:30 AM - 1:00 PM, 4:00 PM - 9:00 PM.",
+        "darshan_types": [
+          {
+            "type": "General Darshan",
+            "wait": "1-3 hours",
+            "cost": "Free"
+          },
+          {
+            "type": "Special Darshan",
+            "wait": "30-60 min",
+            "cost": "Varies by Seva"
+          }
+        ],
+        "dress_code": "Warm clothing required. Traditional attire preferred.",
+        "dos_and_donts": "DO: Take a dip in Tapt Kund before darshan. DON'T: Take photographs inside the sanctum.",
+        "how_to_reach": "Nearest airport: Dehradun (314 km). Railway: Rishikesh (295 km). Road: Motorable road connects up to the temple town.",
+        "accommodation": "GMVN Guest Houses, Parmarth Lok, and several private hotels in Badrinath town.",
+        "prasadam": "Dry fruits, mishri, and Chana.",
+        "important_sevas": "Maha Abhishek (₹4300), Vishnu Sahasranam Path (₹450), Shayan Aarti (₹3000).",
+        "transport_layer": {
+          "nearest_railway": "Rishikesh - 295 km. Travel time: 9-10 hours via NH-58.",
+          "nearest_airport": "Jolly Grant Airport, Dehradun - 314 km.",
+          "bus_services": "Direct buses from Rishikesh, Haridwar, and Dehradun. Shared taxis common from Joshimath.",
+          "internal_movement": "The temple is located in the town; easily walkable. Share autos available to Mana village."
+        },
+        "food_facilities": {
+          "free_meals": "Free meals at the Badrinath Temple Annadana Hall and various Ashrams (like Parmarth Lok).",
+          "paid_food": "Numerous small restaurants and dhabas in the Badrinath market area.",
+          "prasadam_details": "Dry fruits (Chana, Mishri) and sacred Tulsi leaves.",
+          "prasadam_centers": "Official counters near the temple entrance and at the main market."
+        },
+        "support_layer": {
+          "cloakroom": "Locker facilities available at the main entrance and most GMVN guest houses.",
+          "mobile_policy": "Mobile phones strictly prohibited inside the main temple.",
+          "medical_help": "Government Hospital in Badrinath town; emergency services available at the Army camp nearby.",
+          "washrooms_water": "Public toilets and hot water springs (Tapt Kund) for bathing. Drinking water at trust guest houses.",
+          "parking": "Large parking area near the Badrinath bus stand. Charges: ₹50/day.",
+          "free_bus": "Internal movement is mostly by foot; share autos available for Mana village (₹30)."
+        },
+        "transport_fares": {
+          "bus_fares": "Rishikesh to Badrinath: ₹600-₹900. Shared taxi from Joshimath: ₹150.",
+          "local_transport": "Shared autos (frequent), Private taxis for local sightseeing available.",
+          "trains_to_from": "Major trains: Jan Shatabdi, Doon Exp, Mussoorie Exp. Stations: Rishikesh, Haridwar."
+        }
+      },
+      "famous_for": [
+        "The peaceful idol of Lord Badrinarayan",
+        "Natural Hot Springs (Tapt Kund)",
+        "Being the gateway to Mana (Last Village)",
+        "Colorful architecture resembling a Vihara"
+      ],
+      "insider_tips": [
+        "Badrinath is the only Dham accessible by car, making it easier but very crowded during weekends.",
+        "Visit the 'Mana' village (3km away), known as the 'Last Village of India', to see the Vyas Gufa where the Mahabharata was written.",
+        "The Badrinath 'Pravachan' (discourse) in the evenings at the temple complex is deeply philosophical."
+      ],
+      "daily_schedule": [
+        {
+          "time": "04:30 AM",
+          "event": "Maha Abhishek"
+        },
+        {
+          "time": "07:30 AM",
+          "event": "Sarva Darshan begins"
+        },
+        {
+          "time": "01:00 PM",
+          "event": "Noon Break"
+        },
+        {
+          "time": "04:00 PM",
+          "event": "Reopening"
+        },
+        {
+          "time": "06:30 PM",
+          "event": "Geet Govind Recitation"
+        },
+        {
+          "time": "09:00 PM",
+          "event": "Shayan Aarti"
+        }
+      ],
+      "culture_and_traditions": "Badrinath culture is the culture of 'Nara-Narayana'—the meditation of the human and the divine. It's a center of Vedic learning and 'Sanyasa' (renunciation). The 'Badri-Vishal' greeting is a staple of the local Himalayan culture.",
+      "booking_chaos_fix": {
+        "comparison": "General Darshan → Free (1-3 hrs); Special Sevas (₹4000+) → Priority.",
+        "step_by_step": "1. Register at registrationandtrekking.uttarakhand.gov.in. 2. Book special sevas (like Maha Abhishek) on badrinath-kedarnath.gov.in. 3. Reach the temple 1 hour before scheduled seva.",
+        "pro_tip": "Unlike Kedar, Badrinath is road-accessible. Hire a private cab from Rishikesh to save time."
+      },
+      "first_time_navigation": {
+        "entry_point": "Badrinath Bus Stand. Walk towards the Alaknanda river bridge.",
+        "route_guide": "Cross the bridge, visit Tapt Kund (Hot Springs) first, then climb the stairs to the temple facade.",
+        "gates": "Main Entrance (Simhadwar). Exit via the side gates towards the market."
+      },
+      "health_survival_kit": {
+        "warnings": "Oxygen is thin; Tapt Kund water is very hot (check temp before dipping); Sudden rain/landslides on the route.",
+        "elderly_advice": "Walk slowly. Stay in Badrinath town to avoid travel fatigue. Use the local share-autos for short distances.",
+        "survival_tips": "Carry woolens even in summer. Drink warm water. Visit Mana village only if your oxygen levels are stable."
+      },
+      "mission_strategy": {
+        "best_time_slots": "12 PM - 1 PM (Before afternoon closing) or 8 PM (Night Aarti).",
+        "wait_estimation": "Normal: 1-2 hrs. Weekends: 3-5 hrs."
+      },
+      "common_issues": [
+        {
+          "problem": "Extreme Cold",
+          "solution": "Wear 3 layers of woolens even in May. Hot water is available only for limited hours at GMVN guest houses."
+        },
+        {
+          "problem": "Road Landslides",
+          "solution": "Check the Uttarakhand Disaster Management app (itms.uk.gov.in) before starting the drive from Joshimath/Rishikesh."
+        }
+      ],
+      "ticket_intelligence": {
+        "online": "registrationandtrekking.uttarakhand.gov.in for mandatory registration. badrinath-kedarnath.gov.in for special sevas.",
+        "offline": "Counters near the main temple bridge for ₹300 Special Darshan (limited tokens)."
+      }
+    },
+    {
+      "id": "somnath_temple",
+      "name": "Somnath Temple",
+      "history": "Somnath is known as 'The Eternal Shrine'. It is the first of the 12 Jyotirlingas. Its history is a saga of destruction and resurrection. The temple was looted and destroyed by Mahmud of Ghazni in 1024 AD, and later by several other invaders including Alauddin Khilji and Aurangzeb. Each time, it was rebuilt with greater devotion. The present temple, built in the 'Chaulukya' style, was reconstructed after India's independence under the leadership of Sardar Vallabhbhai Patel and completed in 1951. It stands as a symbol of the victory of construction over destruction.",
+      "mythology": "The Moon God (Soma) was cursed by his father-in-law Daksha Prajapati to lose his light because he favored one wife (Rohini) over others. Soma prayed to Lord Shiva at this spot (Prabhas Patan). Shiva partially relieved the curse, allowing the moon to wax and wane. In gratitude, Soma built the first temple in gold, followed by Ravana in silver, Krishna in sandalwood, and King Bhimdev in stone. The temple is situated at the edge of the Arabian Sea.",
+      "special_facts": "The 'Baan Stambh' or Arrow Pillar on the sea wall has an inscription stating that it stands on a point from which there is no land in a straight line till the South Pole. The temple is illuminated with a spectacular laser light and sound show every evening.",
+      "darshan_details": {
+        "timings": "Temple opens at 6:00 AM. Darshan: 6:00 AM - 10:00 PM. Aarti: 7:00 AM, 12:00 PM, 7:00 PM.",
+        "darshan_types": [
+          {
+            "type": "General Darshan",
+            "wait": "30-60 min",
+            "cost": "Free"
+          }
+        ],
+        "dress_code": "Decent traditional attire. No shorts or sleeveless clothes.",
+        "dos_and_donts": "DO: Attend the evening Light and Sound show. DON'T: Take electronics or belts inside.",
+        "how_to_reach": "Nearest airport: Diu (85 km) or Porbandar (130 km). Railway: Veraval (7 km). Road: Connected via NH-51.",
+        "accommodation": "Somnath Trust Guest Houses (Sagar Darshan, Lilavati), private hotels in Veraval.",
+        "prasadam": "Churma Ladoo, Peda.",
+        "important_sevas": "Somnath Puja (₹500), Dhwaja Arohan (₹1500), Light and Sound Show ticket (₹30).",
+        "transport_layer": {
+          "nearest_railway": "Veraval Junction - 7 km. Travel time: 15 min via auto.",
+          "nearest_airport": "Diu Airport - 85 km. Rajkot Airport - 200 km.",
+          "bus_services": "GSRTC buses from Ahmedabad, Rajkot, and Dwarka stop at Somnath. Private AC buses frequent.",
+          "internal_movement": "E-rickshaws and autos available for movement between the temple, Triveni Sangam, and guest houses."
+        },
+        "food_facilities": {
+          "free_meals": "Free Annadanam for all pilgrims at the Somnath Trust Prasadi Bhawan, 11 AM - 3 PM and 7 PM - 10 PM.",
+          "paid_food": "High-quality restaurants at Sagar Darshan and local Gujarati thali houses in Veraval.",
+          "prasadam_details": "Churma Ladoo and Peda sold at official trust counters.",
+          "prasadam_centers": "Official trust counters at the main entrance and near the parking area."
+        },
+        "support_layer": {
+          "cloakroom": "Large, free electronic locker complex at the main Digvijay Dwar entrance.",
+          "mobile_policy": "Mobiles, cameras, belts, and leather items strictly banned; must be deposited.",
+          "medical_help": "24/7 First aid center managed by the Somnath Trust; major hospital in Veraval.",
+          "washrooms_water": "Clean, high-standard restrooms and RO water stations at multiple points within the trust area.",
+          "parking": "Massive parking lot managed by Somnath Trust near the entrance. Charges: ₹40-₹60.",
+          "free_bus": "E-rickshaws and free shuttles connect the trust guest houses to the temple."
+        },
+        "transport_fares": {
+          "bus_fares": "Rajkot to Somnath: ₹250-₹400. Veraval auto to temple: ₹50-₹80.",
+          "local_transport": "E-rickshaws (frequent), Private taxis, GSRTC buses available.",
+          "trains_to_from": "Major trains: Somnath Exp, Veraval-Pune Exp, Jabalpur-Somnath Exp. Station: Veraval Jn (VRL)."
+        }
+      },
+      "famous_for": [
+        "The First Jyotirlinga (Eternal Shrine)",
+        "Arrow Pillar (Baan Stambh) pointing to South Pole",
+        "Resurrection after multiple invasions",
+        "Spectacular Arabian Sea backdrop"
+      ],
+      "insider_tips": [
+        "The 'Somnath Trust' guest houses are the best value and very close to the temple.",
+        "Photography is strictly prohibited; leave all electronics in the free lockers provided by the trust.",
+        "The sea-side walk behind the temple is very peaceful after the evening Aarti."
+      ],
+      "daily_schedule": [
+        {
+          "time": "06:00 AM",
+          "event": "Dwara Opening"
+        },
+        {
+          "time": "07:00 AM",
+          "event": "Morning Aarti"
+        },
+        {
+          "time": "12:00 PM",
+          "event": "Noon Aarti"
+        },
+        {
+          "time": "07:00 PM",
+          "event": "Sayana Aarti"
+        },
+        {
+          "time": "08:00 PM",
+          "event": "Light and Sound Show"
+        },
+        {
+          "time": "10:00 PM",
+          "event": "Temple Closing"
+        }
+      ],
+      "culture_and_traditions": "Somnath represents the culture of 'Resurrection'. Known as the 'Eternal Shrine', its culture is one of unwavering faith and national pride. The 'Dhwaja Arohan' (flag hoisting) culture is unique, where devotees sponsor the changing of the massive temple flag.",
+      "booking_chaos_fix": {
+        "comparison": "General Darshan → Free (under 1 hr); Somnath Puja (₹500) → Priority.",
+        "step_by_step": "1. Visit somnath.org. 2. Book 'Dhwaja Arohan' or special Pujas online. 3. For Light & Sound show, buy tickets at the offline counter near the gate at 6 PM.",
+        "pro_tip": "Booking the evening Light & Sound show is a must for first-timers (starts at 8 PM)."
+      },
+      "first_time_navigation": {
+        "entry_point": "Digvijay Dwar (Main Entrance).",
+        "route_guide": "Deposit ALL electronics (phones/watches/belts) at the free locker complex outside. Enter the main courtyard, move clockwise towards the sanctum.",
+        "gates": "Main: Digvijay Dwar. Sea-side: Promenade exit."
+      },
+      "health_survival_kit": {
+        "warnings": "Strong sea winds; afternoon heat on the stone floor.",
+        "elderly_advice": "Use the battery-operated carts for movement from the trust guest houses to the gate. Seating is available inside the complex.",
+        "survival_tips": "Leave your shoes at the designated 'Joda Ghar'. Wear socks to protect from hot stones."
+      },
+      "mission_strategy": {
+        "best_time_slots": "7 PM (Evening Aarti followed by Light Show).",
+        "wait_estimation": "Normal: 30-45 min. Festivals: 2-3 hrs."
+      },
+      "common_issues": [
+        {
+          "problem": "Electronic Items Banned",
+          "solution": "No smartwatches, phones, or even car keys with sensors allowed inside. Deposit at the electronic locker complex near Digvijay Dwar."
+        },
+        {
+          "problem": "Sea Breeze Fatigue",
+          "solution": "The coastal winds are strong. Drink plenty of water at the RO stations provided by the trust."
+        }
+      ],
+      "ticket_intelligence": {
+        "online": "somnath.org. Book 'Dhwaja Arohan' or special Pujas online. Laser show tickets cannot be booked online.",
+        "offline": "Offline counters near the gate for laser show (₹30) and Somnath Puja (₹500)."
+      }
+    },
+    {
+      "id": "dwarka_temple",
+      "name": "Dwarkadhish Temple (Jagat Mandir)",
+      "coordinates": [
+        22.2442,
+        68.9685
+      ],
+      "history": "Known as the 'Jagat Mandir', it is the spiritual home of Lord Krishna. The original temple was believed to have been built by Krishna's grandson, Vajranabha, over the residential palace of Krishna himself.",
+      "darshan_details": {
+        "timings": "6:30 AM - 1:00 PM, 5:00 PM - 9:30 PM",
+        "dress_code": "Traditional attire preferred. Avoid shorts.",
+        "support_layer": {
+          "cloakroom": "Available at the temple entrance for phones and shoes.",
+          "mobile_policy": "Strictly prohibited inside the main sanctum.",
+          "parking": "Near the Gomti river bridge."
+        }
+      },
+      "booking_chaos_fix": {
+        "step_by_step": "1. Reach Dwarka station. 2. Take an auto to the temple (₹50). 3. Join the 'General Queue' (usually fast)."
+      }
+    },
+    {
+      "id": "rameshwaram_temple",
+      "name": "Ramanathaswamy Temple",
+      "coordinates": [
+        9.2881,
+        79.3174
+      ],
+      "history": "One of the 12 Jyotirlingas and part of the Char Dham. Lord Rama prayed to Shiva here before crossing to Lanka. Famous for its long corridors (the longest in the world).",
+      "darshan_details": {
+        "timings": "5:00 AM - 1:00 PM, 3:00 PM - 9:00 PM",
+        "special_ritual": "22 Holy Well Baths (Theerthas). You MUST take a dip in the sea first, then the 22 wells.",
+        "support_layer": {
+          "cloakroom": "Available at the East Gate.",
+          "mobile_policy": "Not allowed; scanners at entry.",
+          "washrooms": "Near the Agni Theertham (Beach)."
+        }
+      },
+      "insider_tips": [
+        "Carry a change of clothes if you plan to do the 22 Theertham baths.",
+        "Hire a local guide for the 22 wells to navigate efficiently."
+      ]
+    },
+    {
+      "id": "mahakal_temple",
+      "name": "Mahakaleshwar Jyotirlinga, Ujjain",
+      "coordinates": [
+        23.176,
+        75.7885
+      ],
+      "history": "Famous for being the only Jyotirlinga that faces South (Dakshinamukhi). The deity is considered the 'King of Ujjain'.",
+      "darshan_details": {
+        "timings": "4:00 AM - 11:00 PM",
+        "special_event": "Bhasma Aarti (4 AM). Requires online booking 1-2 months in advance.",
+        "support_layer": {
+          "cloakroom": "Free electronic lockers at the main entry.",
+          "medical_help": "First aid station inside the complex.",
+          "parking": "Designated lot 500m from the temple."
+        }
+      },
+      "booking_chaos_fix": {
+        "bhasma_aarti": "Book online at mahakaleshwar.nic.in. Carry the same ID used for booking."
+      }
+    },
+    {
+      "id": "ayodhya_ram_temple",
+      "name": "Ram Janmabhoomi Mandir, Ayodhya",
+      "coordinates": [
+        26.795,
+        82.195
+      ],
+      "history": "The birthplace of Lord Rama. The newly constructed grand temple is a masterpiece of Maru-Gurjara architecture, built without the use of iron or steel.",
+      "darshan_details": {
+        "timings": "6:30 AM - 12:00 PM, 2:00 PM - 10:00 PM",
+        "entry_point": "Entry through 'Sugriva Quila'.",
+        "support_layer": {
+          "cloakroom": "Free PFC (Pilgrim Facility Centre) lockers available near the entry.",
+          "mobile_policy": "Strictly prohibited; scanners at entry.",
+          "transport": "E-carts available for elderly and differently-abled pilgrims."
+        }
+      },
+      "insider_tips": [
+        "Book 'Aarti' passes online in advance to avoid long general queues.",
+        "Visit during evening for the spectacular lighting of the temple."
+      ]
+    },
+    {
+      "id": "vrindavan_banke_bihari",
+      "name": "Banke Bihari Temple, Vrindavan",
+      "coordinates": [
+        27.5815,
+        77.6865
+      ],
+      "history": "Dedicated to Lord Krishna, established by Swami Haridas. The deity is known for its playful and unpredictable nature.",
+      "darshan_details": {
+        "timings": "Summer: 7:45 AM - 12:00 PM, 5:30 PM - 9:30 PM. Winter: 8:45 AM - 1:00 PM, 4:30 PM - 8:30 PM.",
+        "special_ritual": "Curtains are frequently opened and closed to prevent the intense love of devotees from overwhelming the deity.",
+        "support_layer": {
+          "cloakroom": "Private lockers available in the narrow lanes (Galies) outside.",
+          "caution": "Beware of monkeys; they frequently snatch glasses and bags."
+        }
+      },
+      "insider_tips": [
+        "Keep your glasses and mobiles inside your pockets/bags.",
+        "Visit during 'Holi' for the most vibrant experience (Phoolon ki Holi)."
+      ]
+    },
+    {
+      "id": "padmanabhaswamy_temple",
+      "name": "Sree Padmanabhaswamy Temple, Thiruvananthapuram",
+      "coordinates": [
+        8.483,
+        76.9436
+      ],
+      "history": "Known as the wealthiest place of worship in the world. The deity is Lord Vishnu in 'Anantha Shayanam' (eternal sleep) posture.",
+      "darshan_details": {
+        "timings": "3:30 AM - 12:00 PM, 5:00 PM - 8:30 PM",
+        "dress_code": "Strict traditional dress code: Men must wear Dhoti (Mundu) and be bare-chested. Women must wear Saree or long skirt.",
+        "support_layer": {
+          "cloakroom": "Available for mobile phones and bags. Dhoti rental shops available outside.",
+          "security": "High security; metal detectors and physical frisking."
+        }
+      },
+      "insider_tips": [
+        "Rent a Mundu/Dhoti outside if you are not carrying one.",
+        "The morning 'Nirmalya Darshan' at 3:30 AM is the most peaceful."
+      ]
+    },
+    {
+      "id": "siddhivinayak_temple",
+      "name": "Siddhivinayak Temple, Mumbai",
+      "coordinates": [
+        19.0163,
+        72.8302
+      ],
+      "history": "Dedicated to Lord Ganesha, it is one of the most visited shrines in Mumbai. Many celebrities and leaders visit here regularly.",
+      "darshan_details": {
+        "timings": "5:30 AM - 10:30 PM. Special Tuesday Darshan: 3:15 AM - 12:00 AM.",
+        "support_layer": {
+          "cloakroom": "Electronic lockers available for phones and cameras.",
+          "transport": "Nearest railway station: Dadar (West). Best reached by taxi/auto from anywhere in Mumbai."
+        }
+      },
+      "insider_tips": [
+        "Avoid Tuesdays if you dislike massive crowds.",
+        "Book 'Live Darshan' online if you cannot visit physically."
+      ]
+    },
+    {
+      "id": "murudeshwar_temple",
+      "name": "Murudeshwar Temple",
+      "coordinates": [
+        14.094,
+        74.4848
+      ],
+      "history": "Famous for the world's second-tallest Shiva statue and the massive Raja Gopura. The temple is surrounded by the Arabian Sea on three sides.",
+      "darshan_details": {
+        "timings": "3:00 AM - 1:00 PM, 3:00 PM - 8:00 PM",
+        "special_feature": "Raja Gopura Elevator: You can take a lift to the top of the 20-story Gopura for a breathtaking view of the Shiva statue and the sea.",
+        "support_layer": {
+          "cloakroom": "Available near the main entrance.",
+          "parking": "Ample parking near the beach/temple entrance."
+        }
+      },
+      "insider_tips": [
+        "Visit during sunset for the best photos of the Shiva statue.",
+        "The elevator to the top of the Gopura costs ₹20 and is highly recommended."
+      ]
+    },
+    {
+      "id": "dharmasthala_temple",
+      "name": "Sri Manjunatha Swamy Temple, Dharmasthala",
+      "coordinates": [
+        12.946,
+        75.385
+      ],
+      "history": "A unique temple where the deity is Shiva (Manjunatha), the priests are Madhwa Brahmins (Vaishnavites), and the administration is by a Jain Heggade.",
+      "darshan_details": {
+        "timings": "6:30 AM - 2:00 PM, 5:00 PM - 8:30 PM",
+        "free_meals": "Famous for its massive 'Annadana' (free meals) where thousands are fed daily.",
+        "dress_code": "Men must remove their shirts and vests before entering the inner sanctum. Dhotis preferred."
+      },
+      "insider_tips": [
+        "Don't miss the free meal at the Annapoorna Dining Hall.",
+        "Visit the 'Manjusha' museum nearby to see ancient artifacts and vintage cars."
+      ]
+    },
+    {
+      "id": "vaishno_devi_temple",
+      "name": "Vaishno Devi Temple, Katra",
+      "coordinates": [
+        33.0308,
+        74.949
+      ],
+      "history": "One of the most revered Shakti Peethas in India, located in the Trikuta Mountains. The pilgrimage involves a 12km uphill trek from Katra.",
+      "darshan_details": {
+        "timings": "Open 24/7. Darshan is suspended only during morning and evening Aarti.",
+        "special_feature": "The Darshan is of three natural rock formations (Pindis) representing Maha Kali, Maha Lakshmi, and Maha Saraswati.",
+        "support_layer": {
+          "cloakroom": "Free lockers available at Katra and at the Bhawan (Top).",
+          "transport": "Ponies, Palkis, and Helicopter services available from Katra.",
+          "registration": "RFID Yatra Card is MANDATORY (available at Katra station/online)."
+        }
+      },
+      "insider_tips": [
+        "Book Helicopter tickets at least 2 months in advance at maavaishnodevi.org.",
+        "Visit Bhairav Nath temple (further up) AFTER Vaishno Devi darshan to complete the yatra."
+      ]
+    },
+    {
+      "id": "shirdi_sai_temple",
+      "name": "Sai Baba Temple, Shirdi",
+      "coordinates": [
+        19.7645,
+        74.4762
+      ],
+      "history": "The spiritual home of Sai Baba, who lived here for over 50 years. The temple complex is built over his Samadhi.",
+      "darshan_details": {
+        "timings": "4:00 AM - 11:00 PM",
+        "special_event": "Noon Aarti and Shej Aarti (Night) are extremely popular.",
+        "support_layer": {
+          "cloakroom": "Massive locker complexes managed by the Sansthan.",
+          "accommodation": "Sansthan Bhaktiniwas offers the most affordable and clean stay."
+        }
+      },
+      "insider_tips": [
+        "Book 'Paid Pass' online for quicker darshan during weekends.",
+        "Join the 'Mukh Darshan' line if you just want a quick glimpse without touching the Samadhi."
+      ]
+    },
+    {
+      "id": "madurai_meenakshi_temple",
+      "name": "Meenakshi Amman Temple, Madurai",
+      "coordinates": [
+        9.9195,
+        78.1193
+      ],
+      "history": "An ancient temple dedicated to Goddess Meenakshi (Parvati) and Lord Sundareswarar (Shiva). The city of Madurai is built around this massive temple complex, which has 14 gateway towers (Gopurams).",
+      "darshan_details": {
+        "timings": "5:00 AM - 12:30 PM, 4:00 PM - 10:00 PM",
+        "special_feature": "The 'Hall of Thousand Pillars' and the sacred Golden Lily Tank.",
+        "dress_code": "Strict traditional attire: Men (Dhoti/Veshti), Women (Saree/Salwar Kameez).",
+        "support_layer": {
+          "cloakroom": "Available at the East and West entrances.",
+          "mobile_policy": "Strictly prohibited inside the temple; deposit counters available."
+        }
+      },
+      "insider_tips": [
+        "Visit the 'Night Ceremony' at 9 PM when the deity of Shiva is carried to the chamber of Meenakshi.",
+        "Don't miss the museum in the 1000 Pillar Hall."
+      ]
+    },
+    {
+      "id": "kalahasti_temple",
+      "name": "Sri Kalahasteeswara Temple, Sri Kalahasti",
+      "coordinates": [
+        13.7498,
+        79.7034
+      ],
+      "history": "One of the Panchabhoota Sthalas, representing 'Air' (Vayu). Famous for the Rahu-Ketu Sarpa Dosha Nivarana Puja.",
+      "darshan_details": {
+        "timings": "6:00 AM - 9:00 PM",
+        "special_event": "Rahu Ketu Puja (performed daily during Rahu Kaalam).",
+        "support_layer": {
+          "cloakroom": "Available at the temple entrance.",
+          "transport": "Located 36km from Tirupati; easily reachable by bus or taxi."
+        }
+      },
+      "insider_tips": [
+        "If you are performing the Rahu-Ketu Puja, go early (before 8 AM) to avoid the midday heat.",
+        "Visit the Bharadwaja Tirtham (a hill temple) nearby for a peaceful view."
+      ]
+    },
+    {
+      "id": "kamakhya_temple",
+      "name": "Kamakhya Temple, Guwahati",
+      "coordinates": [
+        26.1661,
+        91.7067
+      ],
+      "history": "One of the oldest and most revered Shakti Peethas in India, situated on the Nilachal Hill. It is the center of Tantric worship.",
+      "darshan_details": {
+        "timings": "8:00 AM - 1:00 PM, 2:30 PM - 5:30 PM",
+        "special_ritual": "Ambubachi Mela (Annual monsoon festival celebrating the menstruation of the Goddess).",
+        "support_layer": {
+          "cloakroom": "Available near the main temple entry.",
+          "transport": "Reach via car or shared taxi from Guwahati city centre (7km)."
+        }
+      },
+      "insider_tips": [
+        "Expect very long lines (6-10 hours) for general darshan; VIP passes (₹500) are available at the counter.",
+        "Wear slip-on shoes as you'll need to remove them multiple times."
+      ]
+    },
+    {
+      "id": "mantralayam_temple",
+      "name": "Raghavendra Swamy Matha, Mantralayam",
+      "coordinates": [
+        15.94,
+        77.42
+      ],
+      "history": "The holy abode of Saint Raghavendra Swamy, who entered 'Moola Brindavana' (Samadhi) here alive in 1671.",
+      "darshan_details": {
+        "timings": "6:00 AM - 2:00 PM, 4:00 PM - 9:00 PM",
+        "free_meals": "Free Annadana (Prasadam) served daily for all devotees.",
+        "dress_code": "Men must remove shirts/vests to enter the Moola Brindavana area."
+      },
+      "insider_tips": [
+        "Take a dip in the Tungabhadra river before entering the Matha.",
+        "Visit during the 'Aradhana' (annual festival) for a truly spiritual experience."
+      ]
+    },
+    {
+      "id": "srirangam_temple",
+      "name": "Sri Ranganathaswamy Temple, Srirangam",
+      "coordinates": [
+        10.8624,
+        78.6883
+      ],
+      "history": "One of the largest functioning temple complexes in the world. It is the first of the 108 Divya Desams dedicated to Lord Vishnu.",
+      "darshan_details": {
+        "timings": "6:00 AM - 1:00 PM, 3:00 PM - 9:00 PM",
+        "special_feature": "The temple has 21 magnificent Gopurams (towers), including the massive Rajagopuram (the tallest in India).",
+        "dress_code": "Strict traditional attire: Men (Dhoti), Women (Saree/Salwar Kameez).",
+        "support_layer": {
+          "cloakroom": "Available at the South and North entrances.",
+          "transport": "Located 10km from Trichy city centre; well-connected by bus/auto."
+        }
+      },
+      "insider_tips": [
+        "Hire a guide to explore the massive 156-acre complex to avoid getting lost.",
+        "The 'Viswaroopa Darshan' at 6 AM is highly auspicious."
+      ]
+    },
+    {
+      "id": "chidambaram_temple",
+      "name": "Nataraja Temple, Chidambaram",
+      "coordinates": [
+        11.3995,
+        79.6935
+      ],
+      "history": "One of the Panchabhoota Sthalas, representing 'Akasha' (Ether/Space). It is the center of the world according to cosmic dance (Ananda Tandava) of Shiva.",
+      "darshan_details": {
+        "timings": "6:00 AM - 12:00 PM, 5:00 PM - 10:00 PM",
+        "special_ritual": "Chidambara Rahasyam (The Secret of Chidambaram) - a ritual involving the unveiling of a golden curtain.",
+        "support_layer": {
+          "cloakroom": "Available near the East Gopuram.",
+          "transport": "Well-connected by rail and road; 250km from Chennai."
+        }
+      },
+      "insider_tips": [
+        "Try to attend the 6 PM or 9 PM Aarti to witness the grand musical rituals.",
+        "The temple is managed by the Dikshitar community; respect their local traditions."
+      ]
+    },
+    {
+      "id": "tiruvannamalai_temple",
+      "name": "Annamalaiyar Temple, Tiruvannamalai",
+      "coordinates": [
+        12.2319,
+        79.0677
+      ],
+      "history": "One of the Panchabhoota Sthalas, representing 'Fire' (Agni). Located at the base of the sacred Arunachala hill.",
+      "darshan_details": {
+        "timings": "5:00 AM - 1:00 PM, 3:30 PM - 9:30 PM",
+        "special_event": "Girivalam (Circumambulation of the 14km hill) - extremely popular during full moon nights.",
+        "support_layer": {
+          "cloakroom": "Available near the Rajagopuram (East entrance).",
+          "parking": "Dedicated parking areas on the Girivalam path."
+        }
+      },
+      "insider_tips": [
+        "If you plan to do the 14km Girivalam, start either very early (4 AM) or late in the evening.",
+        "Visit the Sri Ramana Maharshi Ashram nearby for a quiet meditation session."
+      ]
+    },
+    {
+      "id": "lepakshi_temple",
+      "name": "Veerabhadra Temple, Lepakshi",
+      "coordinates": [
+        13.8034,
+        77.6105
+      ],
+      "history": "A 16th-century architectural marvel built during the Vijayanagara Empire. Famous for its hanging pillar and massive monolithic Nandi.",
+      "darshan_details": {
+        "timings": "6:00 AM - 6:00 PM",
+        "special_feature": "The Hanging Pillar (it does not touch the ground completely) and the largest monolithic Nandi in India.",
+        "support_layer": {
+          "cloakroom": "Small counter near the entry.",
+          "transport": "Located 120km from Bangalore; best reached by private car or tour bus."
+        }
+      },
+      "insider_tips": [
+        "Carry a thin cloth or paper to test the 'Hanging Pillar' for yourself.",
+        "The temple is an archaeological site; wear comfortable walking shoes."
+      ]
+    },
+    {
+      "id": "ahobilam_temple",
+      "name": "Nava Narasimha Kshetra, Ahobilam",
+      "coordinates": [
+        15.1328,
+        78.718
+      ],
+      "history": "The place where Lord Narasimha killed the demon Hiranyakashipu. It is home to nine forms of Narasimha (Nava Narasimha).",
+      "darshan_details": {
+        "timings": "6:00 AM - 1:00 PM, 3:00 PM - 5:30 PM (Upper Ahobilam closes early due to forest area).",
+        "special_ritual": "Trekking to the nine temples scattered across the Nallamala forest.",
+        "support_layer": {
+          "cloakroom": "Available at Lower Ahobilam.",
+          "transport": "Trek/Jeep required for Upper Ahobilam temples."
+        }
+      },
+      "insider_tips": [
+        "Wear sturdy trekking shoes as many temples require climbing through forest trails.",
+        "Hire a local guide for the 'Pavana Narasimha' trek."
+      ]
+    },
+    {
+      "id": "dakshineswar_temple",
+      "name": "Dakshineswar Kali Temple, Kolkata",
+      "coordinates": [
+        22.655,
+        88.3575
+      ],
+      "history": "Built by Rani Rashmoni in 1855, this temple was the spiritual home of Sri Ramakrishna Paramahansa.",
+      "darshan_details": {
+        "timings": "6:00 AM - 12:30 PM, 3:30 PM - 9:00 PM",
+        "special_feature": "The 12 Shiva temples (Jyotirlinga replicas) along the river bank.",
+        "support_layer": {
+          "cloakroom": "Available near the main entrance.",
+          "transport": "Reach via Kolkata Metro (Dakshineswar station) or ferry from Belur Math."
+        }
+      },
+      "insider_tips": [
+        "Take the ferry from Belur Math to Dakshineswar for a scenic Hooghly river experience.",
+        "Avoid Sundays and festival days for a peaceful visit."
+      ]
+    },
+    {
+      "id": "kalighat_temple",
+      "name": "Kalighat Kali Temple, Kolkata",
+      "coordinates": [
+        22.5204,
+        88.3421
+      ],
+      "history": "One of the 51 Shakti Peethas. Legend says the toes of Goddess Sati's right foot fell here.",
+      "darshan_details": {
+        "timings": "5:00 AM - 2:00 PM, 5:00 PM - 10:30 PM",
+        "support_layer": {
+          "cloakroom": "Available at the temple entrance.",
+          "caution": "Beware of unofficial guides (pandas) who may pressure for donations."
+        }
+      },
+      "insider_tips": [
+        "Visit early in the morning (before 7 AM) to avoid the intense midday rush.",
+        "The 'Nitya Puja' is a powerful experience to witness."
+      ]
+    },
+    {
+      "id": "thanjavur_brihadeeswara_temple",
+      "name": "Brihadeeswara Temple, Thanjavur",
+      "coordinates": [
+        10.7828,
+        79.1318
+      ],
+      "history": "A UNESCO World Heritage site built by Raja Raja Chola I in 1010 AD. It is one of the largest temples in India and a masterpiece of Dravidian architecture.",
+      "darshan_details": {
+        "timings": "6:00 AM - 12:30 PM, 4:00 PM - 8:30 PM",
+        "special_feature": "The massive 81-ton monolithic stone (Kumbam) at the top of the Vimana and the shadow-less architecture at noon.",
+        "support_layer": {
+          "cloakroom": "Available at the main entry.",
+          "transport": "Well-connected by rail/road; 1km from Thanjavur city center."
+        }
+      },
+      "insider_tips": [
+        "Visit during the golden hour (sunrise/sunset) for the most spectacular view of the granite towers.",
+        "Attend the 'Pradosha' puja when thousands gather to see the massive Nandi."
+      ]
+    },
+    {
+      "id": "belur_chennakesava_temple",
+      "name": "Chennakesava Temple, Belur",
+      "coordinates": [
+        13.1625,
+        75.8595
+      ],
+      "history": "A 12th-century masterpiece of Hoysala architecture commissioned by King Vishnuvardhana. Famous for its intricate soapstone carvings.",
+      "darshan_details": {
+        "timings": "7:30 AM - 1:00 PM, 2:30 PM - 7:30 PM",
+        "special_feature": "The 'Madunika' (dancing ladies) sculptures and the gravity-defying pillars.",
+        "support_layer": {
+          "cloakroom": "Small counter near the entry.",
+          "transport": "Located 220km from Bangalore; easily reachable via Hassan."
+        }
+      },
+      "insider_tips": [
+        "Hire an official guide to explain the detailed mythological stories carved on the outer walls.",
+        "Visit Halebidu (16km away) on the same trip to complete the Hoysala circuit."
+      ]
+    },
+    {
+      "id": "kumbakonam_adi_kumbeswarar",
+      "name": "Adi Kumbeswarar Temple, Kumbakonam",
+      "coordinates": [
+        10.9592,
+        79.3705
+      ],
+      "history": "The oldest Shaivite temple in Kumbakonam. Legend says the 'Kumba' (pot) of creation was washed here after the cosmic deluge.",
+      "darshan_details": {
+        "timings": "6:00 AM - 12:30 PM, 4:00 PM - 9:30 PM",
+        "special_ritual": "Mahamaham Festival: Held once every 12 years (next in 2028), attracting millions to the sacred tank.",
+        "support_layer": {
+          "cloakroom": "Available near the main entrance.",
+          "transport": "Reach via Kumbakonam railway station (2km)."
+        }
+      },
+      "insider_tips": [
+        "Visit the Mahamaham Tank nearby; it is believed to contain the confluence of all holy rivers.",
+        "The temple is famous for its 27-star shrine complex."
+      ]
+    },
+    {
+      "id": "yaganti_temple",
+      "name": "Yaganti Uma Maheswara Temple",
+      "coordinates": [
+        15.3524,
+        78.1345
+      ],
+      "history": "Located in the Nallamala forest, famous for the 'Growing Nandi' and its unique rock-cut caves.",
+      "darshan_details": {
+        "timings": "6:00 AM - 1:00 PM, 3:00 PM - 8:00 PM",
+        "special_feature": "The Growing Nandi: The monolithic stone Nandi is scientifically proven to be increasing in size over time.",
+        "support_layer": {
+          "cloakroom": "Small counter near the entry.",
+          "transport": "Located 100km from Kurnool; best reached by private car."
+        }
+      },
+      "insider_tips": [
+        "Explore the Agastya, Venkateswara, and Veera Brahmam caves within the temple complex.",
+        "The Yaganti Pushkarini (holy pond) has water flowing from a hidden natural spring."
+      ]
+    },
+    {
+      "id": "lingaraj_temple",
+      "name": "Lingaraj Temple, Bhubaneswar",
+      "coordinates": [
+        20.2382,
+        85.8338
+      ],
+      "history": "One of the oldest and largest temples in the 'Temple City' of Bhubaneswar, dating back to the 11th century. It represents the pinnacle of Kalinga architecture.",
+      "darshan_details": {
+        "timings": "5:00 AM - 1:00 PM, 3:30 PM - 9:00 PM",
+        "special_feature": "The main deity is 'Hari-Hara', representing a combination of Shiva and Vishnu.",
+        "support_layer": {
+          "cloakroom": "Available at the East Gate.",
+          "mobile_policy": "Strictly prohibited inside the temple complex."
+        }
+      },
+      "insider_tips": [
+        "Non-Hindus can view the temple from a specially constructed platform outside the East Gate.",
+        "The Bindu Sagar tank nearby is believed to contain drops from every holy river in India."
+      ]
+    },
+    {
+      "id": "kamakshi_amman_temple",
+      "name": "Kamakshi Amman Temple, Kanchipuram",
+      "coordinates": [
+        12.8415,
+        79.7025
+      ],
+      "history": "A 14th-century temple dedicated to Goddess Kamakshi (Parvati), the ultimate form of Shakti. It is the only major Devi temple in Kanchipuram.",
+      "darshan_details": {
+        "timings": "5:30 AM - 12:00 PM, 4:00 PM - 8:30 PM",
+        "special_ritual": "Shri Chakra Puja (performed daily to the sacred Shri Chakra established by Adi Shankaracharya).",
+        "support_layer": {
+          "cloakroom": "Available at the entrance.",
+          "dress_code": "Traditional attire required for main darshan."
+        }
+      },
+      "insider_tips": [
+        "Visit the 'Gayatri Mandapam' inside the temple, which is believed to be the heart of the Goddess.",
+        "Kanchipuram is world-famous for its silk sarees; visit the weaving centers nearby."
+      ]
+    },
+    {
+      "id": "pashupatinath_temple",
+      "name": "Pashupatinath Temple, Kathmandu",
+      "coordinates": [
+        27.7104,
+        85.3486
+      ],
+      "history": "A UNESCO World Heritage site and the most sacred Shiva temple in Nepal. It is located on the banks of the holy Bagmati River.",
+      "darshan_details": {
+        "timings": "4:00 AM - 12:00 PM, 5:00 PM - 9:00 PM",
+        "special_feature": "The four-faced Lingam of Lord Pashupatinath.",
+        "support_layer": {
+          "cloakroom": "Available at the entry gates.",
+          "security": "Only Hindus are allowed inside the main courtyard; others can view from across the river."
+        }
+      },
+      "insider_tips": [
+        "Attend the evening 'Bagmati Aarti' (around 6 PM) for a truly spiritual experience.",
+        "Be respectful of the cremation rituals taking place at the 'Arya Ghat' along the river."
+      ]
+    },
+    {
+      "id": "dwaraka_tirumala",
+      "name": "Dwaraka Tirumala",
+      "deity": "Lord Venkateswara",
+      "coordinates": [
+        16.9634,
+        81.2586
+      ],
+      "location_en": "Dwaraka Tirumala, West Godavari District, Andhra Pradesh",
+      "history": "Dwaraka Tirumala is an ancient hill shrine dedicated to Lord Venkateswara. The temple is named after Saint Dwaraka, who did great penance here. He is believed to have found the self-manifested (Swayambhu) idol of Lord Venkateswara here. It is historically known as 'Chinna Tirupati' (Little Tirupati). The idol is unique because only the upper half of the Lord's form is visible above the ground, and the feet are said to be deep in the earth.",
+      "darshan_details": {
+        "timings": "6:00 AM - 1:00 PM, 3:00 PM - 9:00 PM",
+        "how_to_reach": "Located in Dwaraka Tirumala, around 40 km from Eluru. Well-connected by APSRTC buses from Eluru, Rajahmundry, and Vijayawada. Nearest railway station is Eluru."
+      },
+      "famous_for": [
+        "Swayambhu Lord Venkateswara (Chinna Tirupati)",
+        "Intricate hill temple architecture",
+        "Annual Brahmotsavam festivals"
+      ],
+      "support_layer": {
+        "parking": "Parking facilities available at the base and top of the hill; local auto services run frequently."
+      }
+    },
+    {
+      "id": "swaminarayan_akshardham_temple",
+      "name": "Swaminarayan Akshardham Temple",
+      "coordinates": [
+        40.2234,
+        -74.5878
+      ],
+      "location": "Robbinsville, New Jersey",
+      "history": "The Swaminarayan Akshardham Temple in Robbinsville, New Jersey is a stunning Hindu temple complex that showcases Indian architecture and culture. The temple was inaugurated in 2014 and features a 108-foot high mandir, or temple, with intricate carvings and sculptures. It is a major spiritual and cultural center for the Swaminarayan sect and attracts visitors from around the world."
+    }
+  ],
+  "poojaRecommendations": [
+    {
+      "intent": "career success and education",
+      "temple": "Vijayawada Kanaka Durga / Madurai Meenakshi",
+      "pooja": "Saraswati Pooja / Akshara Abyasam",
+      "benefits": "Removes obstacles in education and career, grants wisdom and focus.",
+      "cost": "Approx ₹100 - ₹500"
+    },
+    {
+      "intent": "health and well-being",
+      "temple": "Srisailam Mallikarjuna Swamy / Kedarnath",
+      "pooja": "Mrityunjaya Homam / Rudrabhishekam",
+      "benefits": "Grants longevity and protects from chronic illnesses and accidents.",
+      "cost": "Approx ₹1500 - ₹3000"
+    },
+    {
+      "intent": "financial prosperity",
+      "temple": "Tirumala Venkateswara Temple / Puri Jagannath",
+      "pooja": "Kalyanotsavam / Lakshmi Pooja",
+      "benefits": "Invokes the blessings of Lakshmi and Vishnu for wealth and family harmony.",
+      "cost": "Approx ₹1000"
+    },
+    {
+      "intent": "marriage and relationship",
+      "temple": "Annavaram Satyanarayana Swamy / Madurai Meenakshi",
+      "pooja": "Satyanarayana Swamy Vratam / Meenakshi Sundareswarar Thiru Kalyanam",
+      "benefits": "Ensures a happy and peaceful married life, removes domestic discord.",
+      "cost": "Approx ₹500 - ₹2000"
+    },
+    {
+      "intent": "protection and removing fear",
+      "temple": "Simhachalam Narasimha Temple / Sabarimala",
+      "pooja": "Sudarshana Homam / Neyyabhishekam",
+      "benefits": "Provides divine protection, removes negative energies and fear.",
+      "cost": "Approx ₹250 - ₹5000"
+    },
+    {
+      "intent": "spiritual liberation and ancestors",
+      "temple": "Varanasi Kashi Vishwanath / Gaya / Badrinath",
+      "pooja": "Ganga Aarti / Pinda Daan / Brahma Kapal Tarpan",
+      "benefits": "Cleanses past sins and grants peace to the souls of ancestors.",
+      "cost": "Approx ₹100 - ₹2000"
+    },
+    {
+      "intent": "removing navagraha dosham",
+      "temple": "Tirupati (Sri Kalahasti) / Somnath",
+      "pooja": "Rahu Ketu Puja / Navagraha Shanti",
+      "benefits": "Neutralizes planetary ill-effects and brings stability to life.",
+      "cost": "Approx ₹500 - ₹2500"
+    },
+    {
+      "intent": "child's well-being and birth",
+      "temple": "Puri Jagannath / Vijayawada Durga",
+      "pooja": "Santana Gopalakrishna Homam",
+      "benefits": "Blesses couples with healthy children and ensures their safety.",
+      "cost": "Approx ₹1000 - ₹3000"
+    }
+  ],
+  "festivalCalendar": [
+    {
+      "festival": "Tirumala Brahmotsavam",
+      "temple": "Tirumala Venkateswara Temple",
+      "duration": "9 days",
+      "frequency": "Annual",
+      "meaning": "The 'Festival of Brahma', a grand celebration of Lord Venkateswara's divine presence on earth.",
+      "crowd_intelligence": {
+        "level": "Extreme",
+        "peak_day": "Day 5 (Garuda Seva)",
+        "best_time_slot": "Early morning (3 AM - 6 AM)"
+      },
+      "daily_schedule": [
+        {
+          "day": 1,
+          "event": "Dwajarohanam (Flag Hoisting)"
+        },
+        {
+          "day": 5,
+          "event": "Garuda Seva (Highest crowd of the year)"
+        },
+        {
+          "day": 9,
+          "event": "Chakrasnanam (Holy Dip)"
+        }
+      ],
+      "darshan_impact": {
+        "waiting_time": "10-14 hours (Sarva Darshan)",
+        "special_entry": "Limited slots; booking highly recommended.",
+        "vip_restrictions": "Break Darshans often cancelled during peak days."
+      },
+      "travel_planning": {
+        "traffic": "Roads from Tirupati to Tirumala extremely congested.",
+        "accommodation": "Fully booked 1-2 weeks in advance. Stay in Tirupati town as fallback.",
+        "best_strategy": "Visit on Day 2 early morning. Avoid Day 5 completely unless participating in the procession."
+      }
+    },
+    {
+      "festival": "Vaikunta Ekadasi",
+      "temple": "Tirupati (Tirumala)",
+      "duration": "1 day (Dwaram stays open for 10 days)",
+      "frequency": "Annual",
+      "meaning": "The opening of the 'Inner Gate of Heaven'. It is believed that passing through the Vaikunta Dwaram on this day grants liberation.",
+      "crowd_intelligence": {
+        "level": "Extreme++",
+        "peak_day": "Main Ekadasi Day",
+        "best_time_slot": "Pre-dawn (before 2 AM)"
+      },
+      "daily_schedule": [
+        {
+          "day": 1,
+          "event": "Opening of Vaikunta Dwaram",
+          "time": "01:30 AM"
+        }
+      ],
+      "darshan_impact": {
+        "waiting_time": "15-24 hours",
+        "special_entry": "Only advanced online bookings allowed."
+      },
+      "travel_planning": {
+        "best_strategy": "Only go if prepared for a full-day wait. Otherwise, visit on days 3-10 of the Dwaram opening for slightly less crowd."
+      }
+    },
+    {
+      "festival": "Vijayawada Dasara (Navaratri)",
+      "temple": "Kanaka Durga Temple",
+      "duration": "10 days",
+      "frequency": "Annual",
+      "date_2026": "October 11 - October 20, 2026",
+      "best_places": [
+        "Vijayawada (Kanaka Durga)",
+        "Mysore (Palace Dasara)",
+        "Kolkata (Durga Puja)"
+      ],
+      "meaning": "Celebration of the victory of Goddess Durga. Vijayawada is famous for its daily 'Alankarams' and the grand Teppotsavam in the Krishna River.",
+      "crowd_intelligence": {
+        "level": "Extreme",
+        "peak_day": "Moola Nakshatram (Oct 18) and Vijayadashami (Oct 20)",
+        "best_time_slot": "Late night (10 PM - 1 AM)"
+      },
+      "daily_schedule": [
+        {
+          "day": "Various",
+          "event": "Daily Alankarams (different forms of the Goddess)"
+        },
+        {
+          "day": 10,
+          "event": "Teppotsavam (Boat festival) on Oct 20 evening."
+        }
+      ],
+      "darshan_impact": {
+        "waiting_time": "8-12 hours",
+        "special_entry": "Online booking mandatory for quick darshan."
+      },
+      "travel_planning": {
+        "best_strategy": "Visit on Day 1 or 2. Mysore is best for the Royal Procession; Kolkata is best for artistic Pandals."
+      }
+    },
+    {
+      "festival": "Maha Shivaratri",
+      "temple": "Srisailam, Varanasi, Somnath",
+      "duration": "1-2 days",
+      "frequency": "Annual",
+      "date_2026": "February 17, 2026",
+      "best_places": [
+        "Srisailam (Mallikarjuna)",
+        "Varanasi (Kashi Vishwanath)",
+        "Somnath (Jyotirlinga)"
+      ],
+      "meaning": "The Great Night of Shiva. Srisailam is unique for its Pagala Alankarana (sacred headgear ritual).",
+      "crowd_intelligence": {
+        "level": "Extreme",
+        "peak_day": "Feb 17",
+        "best_time_slot": "Afternoon (1 PM - 4 PM) before the night rush."
+      },
+      "darshan_impact": {
+        "waiting_time": "10-15 hours",
+        "special_entry": "Sparsha Darshan restricted at Srisailam during peak hours."
+      },
+      "travel_planning": {
+        "best_strategy": "Reach the temple 24 hours early. Varanasi offers the best Ganga Aarti experience; Srisailam offers the best forest-temple vibe."
+      }
+    },
+    {
+      "festival": "Holi (Festival of Colors)",
+      "temple": "Mathura, Vrindavan, Jaipur",
+      "duration": "2 days",
+      "frequency": "Annual",
+      "date_2026": "March 4, 2026",
+      "best_places": [
+        "Mathura/Vrindavan (Banke Bihari)",
+        "Jaipur (Royal Holi)",
+        "Udaipur (Holika Dahan)"
+      ],
+      "meaning": "Festival of colors and the victory of Prahlad. Mathura/Vrindavan is the spiritual home of Holi.",
+      "crowd_intelligence": {
+        "level": "High",
+        "peak_day": "March 4",
+        "best_time_slot": "Morning 9 AM - 12 PM (Temple play)"
+      },
+      "travel_planning": {
+        "best_strategy": "Visit Barsana for Lathmar Holi 4 days before the main date. Wear old clothes and protect your eyes/skin."
+      }
+    },
+    {
+      "festival": "Rama Navami",
+      "temple": "Bhadrachalam, Ayodhya",
+      "duration": "1 day",
+      "frequency": "Annual",
+      "date_2026": "March 27, 2026",
+      "best_places": [
+        "Bhadrachalam (Sita Ramachandra Swamy)",
+        "Ayodhya (Ram Janmabhoomi)"
+      ],
+      "meaning": "Birth of Lord Rama and his divine wedding (Kalyanam).",
+      "crowd_intelligence": {
+        "level": "Very High",
+        "peak_day": "March 27",
+        "best_time_slot": "Early morning"
+      },
+      "travel_planning": {
+        "best_strategy": "Bhadrachalam is iconic for the Talambralu ceremony. Ayodhya is grand with the new temple complex."
+      }
+    },
+    {
+      "festival": "Puri Rath Yatra",
+      "temple": "Jagannath Temple, Puri",
+      "duration": "9-12 days",
+      "frequency": "Annual",
+      "date_2026": "July 16, 2026",
+      "best_places": [
+        "Puri (Odisha)"
+      ],
+      "meaning": "Chariot festival of Lord Jagannath. The deities travel to Gundicha Temple.",
+      "crowd_intelligence": {
+        "level": "Extreme++",
+        "peak_day": "July 16 (Chariot Pulling)",
+        "best_time_slot": "Not applicable (public street event)"
+      },
+      "travel_planning": {
+        "best_strategy": "Book a rooftop view 3 months in advance. Avoid the immediate vicinity of the chariots for safety."
+      }
+    },
+    {
+      "festival": "Krishna Janmashtami",
+      "temple": "Mathura, Dwarka, Mumbai",
+      "duration": "1 day",
+      "frequency": "Annual",
+      "date_2026": "September 4, 2026",
+      "best_places": [
+        "Mathura (Janmabhoomi)",
+        "Dwarka (Dwarkadhish)",
+        "Mumbai (Dahi Handi)"
+      ],
+      "meaning": "Birth of Lord Krishna. Mumbai is famous for its energetic 'Dahi Handi' competitions.",
+      "crowd_intelligence": {
+        "level": "High",
+        "peak_day": "Sept 4",
+        "best_time_slot": "Midnight (Main ritual)"
+      },
+      "travel_planning": {
+        "best_strategy": "Visit Mathura for the 12 AM 'Abhishek'. Visit Mumbai in the afternoon to see the human pyramid competitions."
+      }
+    },
+    {
+      "festival": "Ganesh Chaturthi",
+      "temple": "Mumbai, Pune, Hyderabad",
+      "duration": "10 days",
+      "frequency": "Annual",
+      "date_2026": "September 14, 2026",
+      "best_places": [
+        "Mumbai (Lalbaugcha Raja)",
+        "Pune (Dagdusheth Halwai)",
+        "Hyderabad (Khairatabad)"
+      ],
+      "meaning": "Festival of Lord Ganesha. Mumbai offers the most grand and energetic celebrations.",
+      "crowd_intelligence": {
+        "level": "Extreme",
+        "peak_day": "Sept 14 (Start) and Sept 24 (Visarjan)",
+        "best_time_slot": "Morning 5 AM for Lalbaug darshan."
+      },
+      "travel_planning": {
+        "best_strategy": "Use the local train in Mumbai; avoid private cars near pandals. Lalbaug has a separate 'Mannat' and 'Mukh' line."
+      }
+    },
+    {
+      "festival": "Diwali (Festival of Lights)",
+      "temple": "Varanasi, Ayodhya, Amritsar",
+      "duration": "5 days",
+      "frequency": "Annual",
+      "date_2026": "November 8, 2026",
+      "best_places": [
+        "Varanasi (Ganga Ghats)",
+        "Ayodhya (Deepotsav)",
+        "Amritsar (Golden Temple)"
+      ],
+      "meaning": "Victory of light over darkness. Varanasi is world-famous for its millions of lamps on the river.",
+      "crowd_intelligence": {
+        "level": "High",
+        "peak_day": "Nov 8",
+        "best_time_slot": "Evening 6 PM - 9 PM (Ghat lighting)"
+      },
+      "travel_planning": {
+        "best_strategy": "Visit Varanasi for 'Dev Deepavali' (15 days after Diwali) for an even grander spectacle. Ayodhya is best for the Saryu River lighting."
+      }
+    },
+    {
+      "festival": "Ugadi (Telugu New Year)",
+      "temple": "All major temples in AP & Telangana",
+      "duration": "1 day",
+      "frequency": "Annual",
+      "date_2026": "March 19, 2026",
+      "best_places": [
+        "Tirupati (Tirumala)",
+        "Vijayawada (Kanaka Durga)",
+        "Hyderabad"
+      ],
+      "meaning": "The Telugu New Year. Celebrated with the 'Ugadi Pachadi' representing the six tastes of life. It marks the beginning of the Hindu Lunar calendar.",
+      "crowd_intelligence": {
+        "level": "High",
+        "peak_day": "March 19",
+        "best_time_slot": "Early morning for Panchanga Sravanam (Almanac reading)."
+      },
+      "travel_planning": {
+        "best_strategy": "Visit local temples for special Alankarams. Tirumala is extremely crowded but offers a grand 'Asthanam'."
+      }
+    },
+    {
+      "festival": "Makar Sankranti (Pedda Panduga)",
+      "temple": "Rural Andhra Pradesh & Telangana",
+      "duration": "4 days",
+      "frequency": "Annual",
+      "date_2026": "January 13 - January 16, 2026",
+      "best_places": [
+        "Konaseema (East/West Godavari)",
+        "Nellore",
+        "Rural Telangana"
+      ],
+      "meaning": "The Harvest Festival of Telugu people, also called 'Pedda Panduga'. It marks the Sun's transition into Capricorn.",
+      "daily_schedule": [
+        {
+          "day": 1,
+          "event": "Bhogi (Jan 13): Lighting the Bhogi Mantalu (bonfires) and Bhogi Pallu for children."
+        },
+        {
+          "day": 2,
+          "event": "Sankranti (Jan 14): Main festival day with Surya Aradhana, Muggulu (Rangoli), and Gobbemma."
+        },
+        {
+          "day": 3,
+          "event": "Kanuma (Jan 15): Worship of cattle and animals who helped in the harvest."
+        },
+        {
+          "day": 4,
+          "event": "Mukkanuma (Jan 16): Final day of celebrations and non-veg feasts in some regions."
+        }
+      ],
+      "cultural_icons": [
+        "Haridasu (Singing devotional songs)",
+        "Gangireddu (Decorated bulls)",
+        "Kodi Pandalu (Cockfights in specific areas)",
+        "Gali Pataalu (Kite flying)"
+      ],
+      "crowd_intelligence": {
+        "level": "Very High in Villages",
+        "peak_day": "Jan 14",
+        "best_time_slot": "Morning Surya Puja and evening village fairs."
+      },
+      "travel_planning": {
+        "best_strategy": "Travel to the Godavari districts (Konaseema) for the most authentic experience. Avoid highway travel on Jan 13-14 as traffic is extreme."
+      }
+    },
+    {
+      "festival": "Kedar-Badri Opening",
+      "temple": "Kedarnath / Badrinath",
+      "duration": "1 day",
+      "frequency": "Annual (Summer)",
+      "date_2026": "April 20, 2026 (Tentative - Akshaya Tritiya)",
+      "best_places": [
+        "Kedarnath",
+        "Badrinath"
+      ],
+      "meaning": "Ceremonial opening of the Himalayan shrines after winter.",
+      "crowd_intelligence": {
+        "level": "Extreme",
+        "peak_day": "Opening Day",
+        "best_time_slot": "Early morning"
+      },
+      "travel_planning": {
+        "best_strategy": "Verify final dates 1 month before (released by temple committee). Book Heli services 2 months ahead."
+      }
+    }
+  ]
+}

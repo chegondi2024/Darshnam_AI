@@ -1,0 +1,26 @@
+[
+  {
+    "id": "dwaraka_tirumala_import",
+    "name": "Dwaraka Tirumala",
+    "coords": [16.57, 81.15],
+    "source": "user_import"
+  },
+  {
+    "id": "ramchaura_mandir_import",
+    "name": "Ramchaura Mandir",
+    "coords": [25.667, 85.217],
+    "source": "user_import"
+  },
+  {
+    "id": "patan_devi_import",
+    "name": "Patan Devi",
+    "coords": [25.60531, 85.20629],
+    "source": "user_import"
+  },
+  {
+    "id": "mundeshwari_temple_import",
+    "name": "Mundeshwari Temple",
+    "coords": [24.9833958, 83.5646939],
+    "source": "user_import"
+  }
+]

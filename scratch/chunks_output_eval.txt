@@ -1,0 +1,30 @@
+=========================================
+STEP: 228
+=========================================
+Tool Name: multi_replace_file_content
+Description: "Added a LiveQueueStatus widget below the AskMap bar that shows real-time simulated queue pressure for key facility types (Darshan, Lockers, Toilets, Prasadam, Medical) using getNodeWaitEstimate. It auto-refreshes every 60s and pulses on CRITICAL status."
+
+Failed to parse chunks string with Function: Invalid or unexpected token
+Chunks is not an array: string
+
+
+=========================================
+STEP: 249
+=========================================
+Tool Name: multi_replace_file_content
+Description: "Fixed label collision bug: the spread from getNodeWaitEstimate was overwriting the facility name with the wait string. Now preserves the original facility name by renaming it to facilityName before the spread."
+
+Failed to parse chunks string with Function: Invalid or unexpected token
+Chunks is not an array: string
+
+
+=========================================
+STEP: 253
+=========================================
+Tool Name: multi_replace_file_content
+Description: "Upgraded the Queue Live panel with: a last-refreshed timestamp state, a manual refresh button, a color-coded status legend dot on each row, and a polished header with sector context. Also made the Queue Live button show a critical pulse if any facility is CRITICAL."
+
+Failed to parse chunks string with Function: Invalid or unexpected token
+Chunks is not an array: string
+
+

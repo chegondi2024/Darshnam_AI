@@ -1,0 +1,17 @@
+{
+  "user_id": "USER-7721",
+  "name": "MANIKIRAN",
+  "role": "Pilgrim",
+  "joined_date": "2026-05-01",
+  "preferences": {
+    "primary_language": "Telugu",
+    "theme": "Sacred Porcelain",
+    "accessibility_mode": false,
+    "high_priority_hub": "tirupati"
+  },
+  "stats": {
+    "temples_visited": 4,
+    "itineraries_planned": 12,
+    "total_spiritual_hours": 88
+  }
+}

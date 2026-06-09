@@ -1,0 +1,92 @@
+{
+  "venkateswara_suprabhatam": {
+    "title": "Venkateswara Suprabhatam",
+    "slug": "venkateswara_suprabhatam",
+    "language": "sa",
+    "description": "Suprabhatam to Lord Venkateswara (full morning hymn).",
+    "text_sample": "kumāra śrī śrī... (sample) Om Namo Venkatesaya",
+    "audio_file": null,
+    "external_links": []
+  },
+  "hanuman_chalisa": {
+    "title": "Hanuman Chalisa",
+    "slug": "hanuman_chalisa",
+    "language": "hi",
+    "description": "A devotional hymn to Lord Hanuman.",
+    "text_sample": "श्रीगुरु चरन सरोज रज...",
+    "audio_file": null,
+    "external_links": []
+  },
+  "vishnu_sahasranamam": {
+    "title": "Vishnu Sahasranamam",
+    "slug": "vishnu_sahasranamam",
+    "language": "sa",
+    "description": "Thousand names of Lord Vishnu.",
+    "text_sample": "श्रीशुक्लांबरधरं विष्णुं...",
+    "audio_file": null,
+    "external_links": []
+  },
+  "lalitha_sahasranamam": {
+    "title": "Lalitha Sahasranamam",
+    "slug": "lalitha_sahasranamam",
+    "language": "sa",
+    "description": "Thousand names of Goddess Lalitha.",
+    "text_sample": "ॐ श्री माता लक्ष्मी नमः...",
+    "audio_file": null,
+    "external_links": []
+  },
+  "suprabhatam_allsaints": {
+    "title": "General Suprabhatam Collection",
+    "slug": "suprabhatam_allsaints",
+    "language": "sa",
+    "description": "Collection of morning hymns (Suprabhatam) across temples and deities.",
+    "text_sample": "Suprabhatam sample opening verse...",
+    "audio_file": null,
+    "external_links": []
+  },
+  "govinda_namalu": {
+    "title": "Govinda Namalu",
+    "slug": "govinda_namalu",
+    "language": "te",
+    "description": "Devotional names and chants to Lord Govinda.",
+    "text_sample": "గోవిందా గోవిందా...",
+    "audio_file": null,
+    "external_links": []
+  },
+  "ramayanam_recitation": {
+    "title": "Ramayanam Excerpts",
+    "slug": "ramayanam_recitation",
+    "language": "sa",
+    "description": "Selected recitations from the Ramayana.",
+    "text_sample": "श्रीराम चरितमानस...",
+    "audio_file": null,
+    "external_links": []
+  },
+  "bhagavatam_recitation": {
+    "title": "Bhagavatam Excerpts",
+    "slug": "bhagavatam_recitation",
+    "language": "sa",
+    "description": "Selected recitations from the Srimad Bhagavatam.",
+    "text_sample": "śrīmad bhāgavatam sample...",
+    "audio_file": null,
+    "external_links": []
+  },
+  "krishna_suprabhatam": {
+    "title": "Sri Krishna Suprabhatam",
+    "slug": "krishna_suprabhatam",
+    "language": "sa",
+    "description": "Morning hymn for Lord Krishna.",
+    "text_sample": "Shree Krishna Suprabhatam sample...",
+    "audio_file": null,
+    "external_links": []
+  },
+  "ganesha_suprabhatam": {
+    "title": "Ganesha Suprabhatam",
+    "slug": "ganesha_suprabhatam",
+    "language": "sa",
+    "description": "Morning hymn for Lord Ganesha.",
+    "text_sample": "Vakratunda Mahakaya...",
+    "audio_file": null,
+    "external_links": []
+  }
+}

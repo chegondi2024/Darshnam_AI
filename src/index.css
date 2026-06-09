@@ -1,0 +1,472 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Outfit:wght@300;400;500;600;700;900&display=swap');
+@import "tailwindcss";
+
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   DARSHANAM AI â€” SACRED LIGHT DESIGN SYSTEM v2.0
+   Theme: Warm Saffron Â· Gold Â· Sacred White
+   No dark mode â€” light only
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+
+:root {
+  /* Sacred Color Tokens */
+  --gold:          #d4af37;
+  --gold-bright:   #f0c040;
+  --gold-pale:     #fef9e7;
+  --saffron:       #ff7f00;
+  --saffron-light: #fff3e0;
+  --saffron-mid:   #ffb347;
+  --crimson:       #c0392b;
+  --sacred-cream:  #fff8f0;
+  --lotus-pink:    #e91e8c;
+
+  /* Background */
+  --bg:            #fff8f0;
+  --bg-card:       #ffffff;
+  --bg-glass:      rgba(255, 255, 255, 0.92);
+  --bg-panel:      rgba(255, 248, 240, 0.96);
+
+  /* Text */
+  --text-primary:   #1a0f00;
+  --text-secondary: #6b5040;
+  --text-muted:     #a08070;
+
+  /* Borders & Shadows */
+  --border-light:   rgba(212, 175, 55, 0.15);
+  --border-mid:     rgba(212, 175, 55, 0.30);
+  --shadow-gold:    0 4px 32px rgba(212, 175, 55, 0.12), 0 1px 4px rgba(0,0,0,0.06);
+  --shadow-card:    0 2px 16px rgba(180, 100, 0, 0.08), 0 1px 4px rgba(0,0,0,0.04);
+  --shadow-hover:   0 20px 60px rgba(180, 100, 0, 0.14), 0 4px 16px rgba(0,0,0,0.08);
+
+  font-family: 'Outfit', 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* â”€â”€â”€ RESET â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+* { box-sizing: border-box; }
+
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color-scheme: light;
+}
+
+/* â”€â”€â”€ SACRED AURORA â€” WARM SAFFRON â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+@keyframes aurora-sacred {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.bg-aurora-light {
+  background: linear-gradient(
+    -45deg,
+    #fff8f0,
+    #fff3e0,
+    #ffe9c8,
+    #fff0dc,
+    #fdf6e3
+  );
+  background-size: 400% 400%;
+  animation: aurora-sacred 20s ease infinite;
+}
+
+/* â”€â”€â”€ TYPOGRAPHY â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.gold-text {
+  background: linear-gradient(135deg, #f0c040 0%, #d4af37 40%, #b8860b 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 900;
+}
+
+.saffron-text {
+  background: linear-gradient(135deg, #ff9500 0%, #ff7f00 60%, #e06300 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 900;
+}
+
+/* â”€â”€â”€ GLASS CARD â€” LIGHT SACRED â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.sacred-glass-light {
+  background: rgba(255, 255, 255, 0.92);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  backdrop-filter: blur(24px) saturate(180%);
+  border: 1px solid rgba(212, 175, 55, 0.18);
+  box-shadow: var(--shadow-card);
+}
+
+.sacred-card {
+  background: #ffffff;
+  border: 1px solid rgba(212, 175, 55, 0.15);
+  box-shadow: 0 2px 16px rgba(180, 100, 0, 0.07), 0 1px 4px rgba(0,0,0,0.04);
+  border-radius: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.sacred-card:hover {
+  box-shadow: var(--shadow-hover);
+  border-color: rgba(212, 175, 55, 0.35);
+  transform: translateY(-2px);
+}
+
+/* â”€â”€â”€ SACRED GRID BACKGROUND â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.living-grid-light {
+  background-image:
+    linear-gradient(rgba(212, 175, 55, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 127, 0, 0.03) 1px, transparent 1px);
+  background-size: 60px 60px;
+  animation: grid-shift 30s linear infinite;
+}
+
+@keyframes grid-shift {
+  0%   { background-position: 0 0; }
+  100% { background-position: 60px 60px; }
+}
+
+/* â”€â”€â”€ SCROLLBAR â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.sacred-scrollbar::-webkit-scrollbar { width: 4px; }
+.sacred-scrollbar::-webkit-scrollbar-track { background: transparent; }
+.sacred-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.25);
+  border-radius: 10px;
+}
+.sacred-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 127, 0, 0.45);
+}
+
+/* â”€â”€â”€ BUTTONS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.btn-sacred-gold {
+  background: linear-gradient(135deg, #f0c040 0%, #d4af37 100%);
+  border: 1px solid #c49a28;
+  color: #5c3d00;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  box-shadow: 0 2px 12px rgba(212, 175, 55, 0.30);
+  transition: all 0.3s ease;
+}
+.btn-sacred-gold:hover {
+  background: linear-gradient(135deg, #f5ce50 0%, #e0b830 100%);
+  box-shadow: 0 6px 24px rgba(212, 175, 55, 0.45);
+  transform: translateY(-1px);
+}
+
+.btn-sacred-saffron {
+  background: linear-gradient(135deg, #ff9500 0%, #ff7f00 100%);
+  border: 1px solid #e06300;
+  color: #ffffff;
+  font-weight: 800;
+  box-shadow: 0 2px 12px rgba(255, 127, 0, 0.30);
+  transition: all 0.3s ease;
+}
+.btn-sacred-saffron:hover {
+  background: linear-gradient(135deg, #ffaa22 0%, #ff9500 100%);
+  box-shadow: 0 6px 24px rgba(255, 127, 0, 0.45);
+  transform: translateY(-1px);
+}
+
+.btn-glass-gold {
+  background: #fefce8;
+  border: 1px solid #fde68a;
+  color: #854d0e;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+.btn-glass-gold:hover {
+  background: rgba(234, 179, 8, 0.15);
+  border-color: rgba(234, 179, 8, 0.4);
+  box-shadow: 0 0 24px rgba(234, 179, 8, 0.2);
+}
+
+/* â”€â”€â”€ SHIMMER EFFECT â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.gold-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+.gold-shimmer::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -75%;
+  width: 50%;
+  height: 200%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 200, 80, 0.25),
+    transparent
+  );
+  transform: skewX(-15deg);
+  animation: shimmer-pass 4s infinite linear;
+}
+@keyframes shimmer-pass {
+  0%   { left: -75%; }
+  100% { left: 125%; }
+}
+
+/* â”€â”€â”€ SPINNERS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+@keyframes spin-slow         { from { transform: rotate(0deg);   } to { transform: rotate(360deg);  } }
+@keyframes spin-slow-reverse { from { transform: rotate(360deg); } to { transform: rotate(0deg);    } }
+
+.animate-spin-slow         { animation: spin-slow         60s linear infinite; }
+.animate-spin-slow-reverse { animation: spin-slow-reverse 60s linear infinite; }
+
+/* â”€â”€â”€ SACRED PULSE â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.animate-pulse-sacred {
+  animation: sacred-pulse 6s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+@keyframes sacred-pulse {
+  0%, 100% { opacity: 0.12; transform: translate(-50%, -50%) scale(1); }
+  50%       { opacity: 0.22; transform: translate(-50%, -50%) scale(1.08); }
+}
+
+/* â”€â”€â”€ MARQUEE TICKER â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+@keyframes marquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.animate-marquee             { animation: marquee 45s linear infinite; }
+.animate-marquee:hover       { animation-play-state: paused; }
+
+/* â”€â”€â”€ SLIDE-DOWN PANEL â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-slideDown { animation: slideDown 0.25s ease forwards; }
+
+/* â”€â”€â”€ SACRED SCANLINE (very subtle) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.scanline {
+  width: 100%;
+  height: 120px;
+  background: linear-gradient(
+    0deg,
+    rgba(255,200,80,0) 0%,
+    rgba(255,200,80,0.03) 50%,
+    rgba(255,200,80,0) 100%
+  );
+  opacity: 0.08;
+  position: absolute;
+  bottom: 100%;
+  animation: scanline 8s linear infinite;
+  pointer-events: none;
+}
+@keyframes scanline {
+  0%  { bottom: 100%; }
+  80% { bottom: -100%; }
+  100%{ bottom: -100%; }
+}
+
+/* â”€â”€â”€ LEAFLET POPUP â€” SACRED LIGHT â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.sacred-popup .leaflet-popup-content-wrapper {
+  background: rgba(255, 255, 255, 0.98) !important;
+  color: #1a0f00 !important;
+  border-radius: 1.5rem !important;
+  -webkit-backdrop-filter: blur(16px) !important;
+  backdrop-filter: blur(16px) !important;
+  border: 1px solid rgba(212, 175, 55, 0.2) !important;
+  padding: 8px !important;
+  box-shadow: 0 20px 50px rgba(180, 100, 0, 0.12) !important;
+}
+.sacred-popup .leaflet-popup-tip {
+  background: rgba(255, 255, 255, 0.98) !important;
+}
+.sacred-popup .leaflet-popup-content {
+  margin: 12px 16px !important;
+  line-height: 1.4 !important;
+}
+
+.temple-label-chip {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.temple-label-chip .leaflet-tooltip-content {
+  margin: 0 !important;
+}
+
+.temple-label-chip::before {
+  display: none !important;
+}
+
+.temple-label-title {
+  background: rgba(237, 242, 255, 0.95);
+  color: #0f172a;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  text-align: center;
+  min-width: 86px;
+  box-shadow: 0 10px 24px rgba(2, 6, 23, 0.12);
+}
+
+.temple-label-status {
+  margin-top: 4px;
+  color: #f97316;
+  text-align: center;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+/* â”€â”€â”€ MARKDOWN PROSE â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.markdown-prose {
+  font-family: 'Outfit', 'Inter', sans-serif;
+  line-height: 1.65;
+  color: #1a0f00;
+}
+.markdown-prose p           { margin-bottom: 0.75em; }
+.markdown-prose p:last-child{ margin-bottom: 0; }
+.markdown-prose strong      { font-weight: 900; color: #7c2d12; }
+.markdown-prose ul          { list-style-type: disc;    padding-left: 1.25em; margin-bottom: 0.75em; }
+.markdown-prose ol          { list-style-type: decimal; padding-left: 1.25em; margin-bottom: 0.75em; }
+.markdown-prose li          { margin-bottom: 0.25em; }
+.markdown-prose li:last-child { margin-bottom: 0; }
+.markdown-prose h1,
+.markdown-prose h2,
+.markdown-prose h3 {
+  font-weight: 900;
+  color: #5c1d00;
+  margin-top: 1em;
+  margin-bottom: 0.5em;
+}
+.markdown-prose code {
+  background-color: #fff3e0;
+  padding: 0.2em 0.4em;
+  border-radius: 0.25rem;
+  font-family: monospace;
+  font-size: 0.9em;
+  color: #7c2d12;
+  border: 1px solid rgba(255,127,0,0.15);
+}
+
+/* â”€â”€â”€ SELECTABLE UTILITY â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.selectable, .selectable * {
+  -webkit-user-select: text !important;
+  -moz-user-select: text !important;
+  user-select: text !important;
+}
+
+/* â”€â”€â”€ ACCESSIBILITY â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+:focus-visible {
+  outline: 2px solid #ff7f00;
+  outline-offset: 4px;
+}
+
+/* â”€â”€â”€ MISC UTILITIES â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.pause { animation-play-state: paused !important; }
+
+@keyframes shine {
+  0%  { left: -100%; }
+  20% { left:  100%; }
+  100%{ left:  100%; }
+}
+.animate-shine { animation: shine 5s infinite; }
+
+.animate-route-flow {
+  stroke-dasharray: 20 20;
+  animation: routeFlow 1.5s linear infinite;
+}
+@keyframes routeFlow {
+  from { stroke-dashoffset: 40; }
+  to   { stroke-dashoffset: 0;  }
+}
+
+/* â”€â”€â”€ SACRED BADGE GLOW â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.badge-live {
+  background: linear-gradient(135deg, #d4edda, #c3e6cb);
+  border: 1px solid #a3d9a5;
+  color: #155724;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.badge-sacred {
+  background: linear-gradient(135deg, #fff3e0, #ffe0b2);
+  border: 1px solid rgba(255,127,0,0.3);
+  color: #7c3500;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+/* â”€â”€â”€ SACRED DIVIDER â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.sacred-divider {
+  border: none;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(212, 175, 55, 0.35),
+    rgba(255, 127, 0, 0.20),
+    rgba(212, 175, 55, 0.35),
+    transparent
+  );
+  margin: 1.5rem 0;
+}
+
+/* â”€â”€â”€ HERO GRADIENT HEADER â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.sacred-header-bg {
+  background: linear-gradient(
+    180deg,
+    rgba(255,255,255,0.98) 0%,
+    rgba(255,248,240,0.95) 100%
+  );
+  border-bottom: 1px solid rgba(212,175,55,0.2);
+  box-shadow: 0 4px 24px rgba(180,100,0,0.06);
+}
+
+/* â”€â”€â”€ NAV DOCK STYLING â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.sacred-dock {
+  background: rgba(255, 255, 255, 0.92);
+  -webkit-backdrop-filter: blur(24px) saturate(160%);
+  backdrop-filter: blur(24px) saturate(160%);
+  border: 1px solid rgba(212, 175, 55, 0.22);
+  box-shadow:
+    0 -2px 0 rgba(212, 175, 55, 0.15) inset,
+    0 8px 40px rgba(180, 100, 0, 0.12),
+    0 2px 8px rgba(0,0,0,0.06);
+}
+
+.sacred-dock-btn-active {
+  background: linear-gradient(135deg, #ff9500, #ff7f00);
+  color: #ffffff;
+  box-shadow: 0 4px 16px rgba(255, 127, 0, 0.35);
+}
+
+.sacred-dock-btn-highlight {
+  background: linear-gradient(135deg, #fff3e0, #ffe9c8);
+  color: #c05000;
+  border: 1px solid rgba(255, 127, 0, 0.25);
+}
+
